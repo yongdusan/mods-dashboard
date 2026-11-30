@@ -1,8 +1,37 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "update_frequency": "Weekly review + ad hoc for major contracts, earnings and project milestones",
   "update_frequency_ko": "주 1회 정기 점검 + 주요 계약/실적/프로젝트 이벤트 발생 시 수시 업데이트",
   "items": [
+    {
+      "id": 167,
+      "date": "2026-11-26",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "Equinor, JAPEX Agree Swap Involving Goliat, Verdande",
+      "summary": "Equinor가 JAPEX의 Verdande 지분 3.5%를 인수해 지분을 약 62.8%로 늘리고, JAPEX는 Equinor로부터 Goliat 지분 8%를 인수한다(Equinor는 27% 유지). Arkenstone·Rhadamanthys 탐사 광구 지분 일부도 이전되며 Equinor는 6,500만 달러를 받는다. 거래 완료는 2026년 말~2027년 초 예상이다.",
+      "summary_en": "Equinor will raise its Verdande stake to about 62.8% by acquiring JAPEX's 3.5%, while JAPEX acquires an 8% stake in Goliat from Equinor, which keeps 27%. Stakes in the Arkenstone and Rhadamanthys exploration areas are also transferred, and Equinor receives $65 million. Completion is expected between late 2026 and early 2027.",
+      "companies": [
+        "Equinor",
+        "JAPEX"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/equinor_japex_agree_swap_involving_goliat_verdande-26-nov-2026-185174-article/"
+    },
+    {
+      "id": 168,
+      "date": "2026-11-24",
+      "sector": "E&P/CAPEX",
+      "category": "Outlook",
+      "title": "Petrobras Lifts Spending to $122B in 2027-2031 Plan",
+      "summary": "Petrobras가 2027~2031 5개년 투자 계획을 기존 1,090억 달러에서 12% 늘린 약 1,220억 달러로 상향했다. E&P 투자는 약 870억 달러(70% 이상)로 이전 780억 달러에서 증가했고, 2031년까지 신규 생산설비 9기가 가동될 예정이다. 원유 생산은 2027년 290만 b/d에 도달해 유지될 전망이다.",
+      "summary_en": "Petrobras raised its 2027-2031 five-year investment plan by 12% from $109 billion to about $122 billion. E&P spending rises to roughly $87 billion (over 70% of the total) from $78 billion, with nine new production units expected online through 2031. Oil output is expected to reach 2.9 million b/d in 2027 and hold there.",
+      "companies": [
+        "Petrobras"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/petrobras_lifts_spending_to_122b-24-nov-2026-185157-article/"
+    },
     {
       "id": 162,
       "date": "2026-11-20",
@@ -1899,69 +1928,6 @@
       "source": "Offshore Energy",
       "url": "https://www.offshore-energy.biz/worlds-largest-flng-crosses-the-fid-finish-line-with-5-billion-committed/",
       "summary_en": "Delfin Midstream took FID on the first FLNG vessel for its Delfin LNG project offshore Louisiana (about $5 billion committed). At 4.4 mtpa it will be the world's largest FLNG and the first floating liquefaction facility in the United States.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 49,
-      "date": "2026-06-02",
-      "sector": "Drilling",
-      "category": "M&A",
-      "title": "Eldorado Drilling to acquire Vantage Drilling",
-      "summary": "Vantage Drilling이 노르웨이 Eldorado Drilling에 인수되는 합병 계약을 체결했습니다. 주주는 주당 19달러를 현금으로 받으며(지분가치 약 2억 5,760만 달러), Eldorado 주요 주주가 1억 2,500만 달러의 자본을 약정했습니다.",
-      "companies": [
-        "Eldorado Drilling",
-        "Vantage Drilling"
-      ],
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/eldorado_to_acquire_vantage_drilling-02-jun-2026-183834-article/?rss=true",
-      "summary_en": "Vantage Drilling agreed to be acquired by Norway's Eldorado Drilling for $19 a share in cash (about $257.6 million equity value), with Eldorado's principal shareholder committing $125 million of equity funding.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 42,
-      "date": "2026-06-01",
-      "sector": "FPSO/FLNG",
-      "category": "Contract",
-      "title": "Petrobras Signs ~$7.8B SEAP FPSO Contracts with SBM Offshore for Two Units",
-      "summary": "페트로브라스가 세르지피-알라고아스(SEAP) 심해 프로젝트를 위해 SBM Offshore와 FPSO 2척(P-81·P-87) BOT 계약을 체결했으며, 계약 규모는 약 $7.8B으로 추정된다. 두 FPSO의 합산 생산 용량은 하루 24만 배럴·가스 2,200만 m³이며, SEAP II 초도 생산은 2030년으로 예정된다. FID는 4월에 완료됐으며, 이번 계약으로 SBM Offshore의 브라질 BOT FPSO 수주 잔고가 2척 늘었다.",
-      "companies": [
-        "Petrobras",
-        "SBM Offshore"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/sbm-offshore-and-petrobras-seal-fpso-pair-deal-for-12-billion-oil-gas-duo/",
-      "summary_en": "Petrobras signed BOT contracts with SBM Offshore for two FPSOs (P-81 and P-87) for the Sergipe-Alagoas deepwater (SEAP) projects, estimated at about $7.8 billion. Combined capacity is 240,000 bpd of oil and 22 million m³/d of gas, with SEAP II first oil planned for 2030 after FIDs in December 2025 and April 2026."
-    },
-    {
-      "id": 44,
-      "date": "2026-05-30",
-      "sector": "E&P/CAPEX",
-      "category": "M&A",
-      "title": "Kretinsky Eyes Increased Stake in TotalEnergies",
-      "summary": "체코 억만장자 Daniel Kretinsky가 TotalEnergies 지분 확대 가능성을 언급했습니다. 그가 50%+1주를 가진 EPH는 유럽 발전·배터리 자산 지분 50%를 넘기는 대가로 약 75억 유로 상당의 주식을 받아 TotalEnergies 지분 약 4.2%를 보유하고 있습니다.",
-      "companies": [
-        "TotalEnergies",
-        "Daniel Kretinsky"
-      ],
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/kretinsky_sees_potential_to_boost_totalenergies_stake-30-may-2026-183811-article/?rss=true",
-      "summary_en": "Czech billionaire Daniel Kretinsky said he is open to increasing his TotalEnergies holding. EPH, which he controls with 50% plus one share, owns about 4.2% after receiving roughly €7.5 billion of shares in exchange for 50% of a European power and battery portfolio.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 43,
-      "date": "2026-05-27",
-      "sector": "Drilling",
-      "category": "M&A",
-      "title": "Noble Appoints Halliburton CEO as Director",
-      "summary": "Noble Corporation 이사회가 Halliburton 회장 겸 CEO Jeff Miller를 이사로 선임했습니다.",
-      "companies": [
-        "Noble Corporation",
-        "Halliburton"
-      ],
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/noble_appoints_halliburton_ceo_as_director-27-may-2026-183790-article/?rss=true",
-      "summary_en": "Noble Corporation's board appointed Jeff Miller, Halliburton's chairman, president and CEO, as a director.",
       "fact_checked": "2026-10-08"
     }
   ],
