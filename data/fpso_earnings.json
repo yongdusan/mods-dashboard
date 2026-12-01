@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "companies": [
     {
       "name": "SBM Offshore",
@@ -1023,6 +1023,33 @@
             "BW Catcher contract extended to end-2030 — ~$490M of firm backlog added; total backlog $2.2B (97% firm)",
             "Performing FEED for Equinor's Bay du Nord FPSO, opened a St. John's office; available liquidity $511M, dividend $0.063/share"
           ]
+        },
+        {
+          "period": "Q3 2026",
+          "revenue_musd": 176.9,
+          "adj_ebitda_musd": 82.2,
+          "ebitda_margin_pct": 46.5,
+          "units_on_lease": 4,
+          "backlog_busd": 2.2,
+          "source": "Q3 2026 Results (Nov 2026) — EBITDA·backlog·순이익은 보도자료(Inderes 게재본) 기준; 매출 $176.9M은 Investing.com 실적 슬라이드 요약 기준(보도자료 본문 미확인); backlog는 expected operating cashflow 기준; 임대 유닛 수는 직전 분기와 동일(변동 공시 없음)",
+          "source_en": "Q3 2026 Results (Nov 2026) — EBITDA, backlog and net profit per press release (Inderes copy); revenue of $176.9M per Investing.com results-slides summary (not confirmed in the press release text); backlog on an expected operating cash flow basis; units on lease unchanged from prior quarter (no change disclosed)",
+          "highlights": [
+            "Q3 EBITDA $82.2M(Q2 $62.5M), 순이익 $44.3M(Q2 손실 $102.1M, BW Opal 손상 $125.3M 반영), 영업현금흐름 $91.0M",
+            "BW Opal 10월 초 명목용량 도달, 수출량이 고객 지명량 충족 — Q3 상업 가동률 약 80%; Practical Completion은 2027년 2분기 예상",
+            "FY2026 EBITDA 가이던스 $260–280M로 하단 상향(기존 $250–280M)",
+            "백로그 $2.2B(97% firm, 2026.09.30), 순현금 $82M, 가용 유동성 $476.1M",
+            "Bay du Nord FPSO FEED 9월 완료 — FID·계약 award는 2027년 초 예상; 전략 검토(2025.12 발표) 진행 중",
+            "Q3 배당 $0.063/주, 함대 가중평균 가동률 98.8%"
+          ],
+          "highlights_en": [
+            "Q3 EBITDA $82.2M (Q2 $62.5M), net profit $44.3M (Q2 loss $102.1M incl. $125.3M BW Opal impairment), operating cash flow $91.0M",
+            "BW Opal reached nameplate capacity in early October with export volumes meeting client nominations — Q3 commercial uptime ~80%; Practical Completion expected Q2 2027",
+            "FY2026 EBITDA guidance narrowed to the upper end at $260–280M (was $250–280M)",
+            "Backlog $2.2B (97% firm, 30 Sep 2026), net cash $82M, available liquidity $476.1M",
+            "Bay du Nord FPSO FEED completed in September — FID and contract award expected early 2027; strategic review (announced Dec 2025) ongoing",
+            "Q3 dividend $0.063/share, fleet weighted-average uptime 98.8%"
+          ],
+          "source_url": "https://www.inderes.fi/en/releases/bw-offshore-third-quarter-results-2026"
         }
       ]
     },
