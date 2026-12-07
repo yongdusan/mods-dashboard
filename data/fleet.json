@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "data_quality": {
     "contract_data": {
       "confidence": "medium",
@@ -67,12 +67,14 @@
     "valaris_jackups_2026_10_13_en": "All Valaris jack-ups reconciled to the 2026-08-05 FSR: 18 missing rigs added (North Sea HE, legacy, benign, leased to ARO); specs on the existing 10 corrected to FSR design and delivery year. Sold rigs excluded (104 and 109 Jun/Jul 2026, 111 recycled Sep 2026).",
     "removed_2026_11_14_rigs": "Borr Prospector 5 삭제 — Borr 공시(2026-10-25): 2026-10-24 가봉 해상에서 프리로드 중 펀치스루로 안정성을 잃고 침몰(BW Energy 계약 수행 중).",
     "removed_2026_11_14_rigs_en": "Removed Borr Prospector 5 — Borr release (2026-10-25): on 2026-10-24 offshore Gabon the rig suffered a punch-through during preload, lost stability and sank (while contracted to BW Energy).",
-    "removed_2026_11_14_rigs_source": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126040699/ef20084379_ex99-1.htm"
+    "removed_2026_11_14_rigs_source": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126040699/ef20084379_ex99-1.htm",
+    "borr_fsr_2026_12_07": "Borr 2026-11-18 FSR(SEC 6-K) 기준 28척 전수 대조: 변경 12척(Bestla·Grid·Hild·Idun·Mist·Natt·Norve·Odin·Prospector 1·Sif·Skald·Vali), 나머지 16척 변경 없음 재확인.",
+    "borr_fsr_2026_12_07_en": "All 28 Borr rigs reconciled to the 2026-11-18 FSR (SEC 6-K): 12 changed (Bestla, Grid, Hild, Idun, Mist, Natt, Norve, Odin, Prospector 1, Sif, Skald, Vali); 16 reconfirmed unchanged."
   },
   "prev_week": {
     "total": 161,
-    "on_contract": 116,
-    "idle_stacked": 45
+    "on_contract": 118,
+    "idle_stacked": 43
   },
   "rigs": [
     {
@@ -1460,12 +1462,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Foxtrot International 코트디부아르 2026-02~2027-03(2027-02에서 연장)\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Foxtrot International, Ivory Coast, 2026-02~2027-03. Operating. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-11-23 감사] Borr FSR(2026-11-18) 대조 — Foxtrot, Ivory Coast, 2026-02~2027-03, Operating, 변동 없음",
-      "verified": "2026-11-23",
-      "data_note_en": "Foxtrot International, Ivory Coast, Feb 2026–Mar 2027 (extended from Feb 2027)\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Foxtrot International, Ivory Coast, 2026-02–2027-03. Operating. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-11-23 audit] Borr FSR (2026-11-18) checked — Foxtrot, Ivory Coast, Feb 2026–Mar 2027, operating; no change"
+      "data_note": "Foxtrot International 코트디부아르 2026-02~2027-03(2027-02에서 연장)\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Foxtrot International, Ivory Coast, 2026-02~2027-03. Operating. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-11-23 감사] Borr FSR(2026-11-18) 대조 — Foxtrot, Ivory Coast, 2026-02~2027-03, Operating, 변동 없음\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Foxtrot International, Ivory Coast, Feb 2026–Mar 2027 (extended from Feb 2027)\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Foxtrot International, Ivory Coast, 2026-02–2027-03. Operating. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-11-23 audit] Borr FSR (2026-11-18) checked — Foxtrot, Ivory Coast, Feb 2026–Mar 2027, operating; no change\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Ran",
@@ -1492,9 +1494,9 @@
       "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
       "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Eni 멕시코 계약 2025-05~2027-12 (2026-10 연장 반영)\n데이레이트 미공시\n[2026-11-30 감사] Idle/계약 없음→On Contract, Eni 2025-05~2027-12: FSR(2026-11-18) 연장 반영",
-      "verified": "2026-11-30",
-      "data_note_en": "Eni Mexico contract May 2025–Dec 2027 (extension from Oct 2026 reflected)\nDayrate not disclosed\n[2026-11-30 audit] Idle/no contract→On Contract, Eni May 2025–Dec 2027: per FSR (2026-11-18) extension"
+      "data_note": "Eni 멕시코 계약 2025-05~2027-12 (2026-10 연장 반영)\n데이레이트 미공시\n[2026-11-30 감사] Idle/계약 없음→On Contract, Eni 2025-05~2027-12: FSR(2026-11-18) 연장 반영\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Eni Mexico contract May 2025–Dec 2027 (extension from Oct 2026 reflected)\nDayrate not disclosed\n[2026-11-30 audit] Idle/no contract→On Contract, Eni May 2025–Dec 2027: per FSR (2026-11-18) extension\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Thor",
@@ -1521,9 +1523,9 @@
       "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
       "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "PVEP-Cuulong(베트남) 2026-08~2026-12\n다음: 미공개 운영사 베트남 2026-12~2027-05(확정)\n데이레이트 미공시\n[2026-11-30 감사] 2026-07~2026-11→2026-08~2026-12, 다음 2026-11~2027-04→2026-12~2027-05: FSR(2026-11-18)",
-      "verified": "2026-11-30",
-      "data_note_en": "PVEP-Cuulong (Vietnam) Aug 2026–Dec 2026\nNext: undisclosed operator, Vietnam, Dec 2026–May 2027 (committed)\nDayrate not disclosed\n[2026-11-30 audit] Jul–Nov 2026→Aug–Dec 2026; next Nov 2026–Apr 2027→Dec 2026–May 2027: per FSR (2026-11-18)"
+      "data_note": "PVEP-Cuulong(베트남) 2026-08~2026-12\n다음: 미공개 운영사 베트남 2026-12~2027-05(확정)\n데이레이트 미공시\n[2026-11-30 감사] 2026-07~2026-11→2026-08~2026-12, 다음 2026-11~2027-04→2026-12~2027-05: FSR(2026-11-18)\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "PVEP-Cuulong (Vietnam) Aug 2026–Dec 2026\nNext: undisclosed operator, Vietnam, Dec 2026–May 2027 (committed)\nDayrate not disclosed\n[2026-11-30 audit] Jul–Nov 2026→Aug–Dec 2026; next Nov 2026–Apr 2027→Dec 2026–May 2027: per FSR (2026-11-18)\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Joro",
@@ -1550,9 +1552,9 @@
       "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
       "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "미공개 운영사, 영국 2026-10~2027-01 (2027-03까지 옵션)\n데이레이트 미공시\n[2026-11-30 감사] Idle→On Contract, 영국 2026-10~2027-01: FSR(2026-11-18)",
-      "verified": "2026-11-30",
-      "data_note_en": "Undisclosed operator, UK, Oct 2026–Jan 2027 (option to Mar 2027)\nDayrate not disclosed\n[2026-11-30 audit] Idle→On Contract, UK Oct 2026–Jan 2027: per FSR (2026-11-18)"
+      "data_note": "미공개 운영사, 영국 2026-10~2027-01 (2027-03까지 옵션)\n데이레이트 미공시\n[2026-11-30 감사] Idle→On Contract, 영국 2026-10~2027-01: FSR(2026-11-18)\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Undisclosed operator, UK, Oct 2026–Jan 2027 (option to Mar 2027)\nDayrate not disclosed\n[2026-11-30 audit] Idle→On Contract, UK Oct 2026–Jan 2027: per FSR (2026-11-18)\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Groa",
@@ -1579,9 +1581,9 @@
       "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
       "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "계선(warm stacked), UAE · 투입 가능\n[2026-11-30 감사] 변경 없음: FSR(2026-11-18)로 재확인",
-      "verified": "2026-11-30",
-      "data_note_en": "Warm stacked in the UAE · available\n[2026-11-30 audit] No change: reconfirmed against FSR (2026-11-18)"
+      "data_note": "계선(warm stacked), UAE · 투입 가능\n[2026-11-30 감사] 변경 없음: FSR(2026-11-18)로 재확인\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Warm stacked in the UAE · available\n[2026-11-30 audit] No change: reconfirmed against FSR (2026-11-18)\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Idun",
@@ -1589,10 +1591,10 @@
       "type": "Jack-up",
       "water_depth_ft": 350,
       "status": "On Contract",
-      "operator": "Undisclosed",
+      "operator": "PVEP-HCM",
       "location": "Vietnam",
-      "contract_start": null,
-      "contract_end": null,
+      "contract_start": "2026-11",
+      "contract_end": "2027-03",
       "day_rate_kusd": null,
       "specs": {
         "build_year": 2013,
@@ -1605,12 +1607,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling 6-K Exhibit 99.1, Sep 15 2026 (contract update: Odin, Idun, Bestla)",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126036705/ef20082084_ex99-1.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "미공개 운영사 베트남 2026-07~09 → HLHV JOC 베트남 2026-09~10\n다음: 미공개 운영사(베트남) 3공 약 130일, 2026년 4분기 현 계약에 이어 개시(Borr 2026-09-15 공시) — 개시 월·종료일 미공시\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): HLHV JOC, Vietnam, 2026-09~2026-10. Follow-on after undisclosed Jul–Sep 2026 work. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력). [2026-11-14 감사] HLHV JOC 2026-09~2026-10→미공개 운영사(베트남) 3-well 약 130일, 시작/종료 null: 2026-09-15 Borr 공시 \"scheduled to commence in the fourth quarter of 2026, in direct continuation of the rig’s current contract\" — 개시 월·종료일 미공시라 날짜는 null. Dayrate 미공시.",
-      "verified": "2026-11-14",
-      "data_note_en": "Undisclosed operator, Vietnam, Jul–Sep 2026 → HLHV JOC, Vietnam, Sep–Oct 2026\nNext: undisclosed operator (Vietnam), 3 wells ~130 days, starting Q4 2026 in direct continuation (Borr release 2026-09-15) — start month and end date not disclosed\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): HLHV JOC, Vietnam, 2026-09–2026-10. Follow-on after undisclosed Jul–Sep 2026 work. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill). [2026-11-14 audit] HLHV JOC 2026-09–2026-10 → undisclosed operator (Vietnam) 3-well ~130 days, start/end null: Borr release 2026-09-15 \"scheduled to commence in the fourth quarter of 2026, in direct continuation of the rig’s current contract\" — start month and end date not disclosed, so dates null. Dayrate not disclosed."
+      "data_note": "PVEP-HCM 베트남 2026-11~2027-03 (HLHV JOC 직후 연속)\n데이레이트 미공시\n[2026-12-07 감사] 미공개 운영사·계약일 미상→PVEP-HCM 2026-11~2027-03: FSR(2026-11-18)",
+      "verified": "2026-12-07",
+      "data_note_en": "PVEP-HCM Vietnam Nov 2026–Mar 2027 (direct continuation from HLHV JOC)\nDayrate not disclosed\n[2026-12-07 audit] undisclosed operator/dates unknown→PVEP-HCM Nov 2026–Mar 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Saga",
@@ -1634,12 +1636,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Brunei Shell Petroleum 2022-11~2027-04, 연장 옵션\n이전에 표시된 ONGC 인도 계약은 출처가 없어 삭제\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Brunei Shell Petroleum, Brunei, 2022-11~2027-04. Operating with option to extend. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Brunei Shell Petroleum Nov 2022–Apr 2027, with option to extend\nThe earlier ONGC India entry was unsourced and removed\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Brunei Shell Petroleum, Brunei, 2022-11–2027-04. Operating with option to extend. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "Brunei Shell Petroleum 2022-11~2027-04, 연장 옵션\n이전에 표시된 ONGC 인도 계약은 출처가 없어 삭제\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Brunei Shell Petroleum, Brunei, 2022-11~2027-04. Operating with option to extend. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Brunei Shell Petroleum Nov 2022–Apr 2027, with option to extend\nThe earlier ONGC India entry was unsourced and removed\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Brunei Shell Petroleum, Brunei, 2022-11–2027-04. Operating with option to extend. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Var",
@@ -1663,12 +1665,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "계선(warm stacked), 싱가포르 · 투입 가능\n이전에 표시된 Aker BP 노르웨이 계약은 출처가 없어 삭제\n[2026-10-13] FSR(2026-08-11): 계선(warm stacked), Singapore. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Warm stacked in Singapore · available\nThe earlier Aker BP Norway entry was unsourced and removed\n[2026-10-13] FSR (2026-08-11): warm stacked, Singapore. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "계선(warm stacked), 싱가포르 · 투입 가능\n이전에 표시된 Aker BP 노르웨이 계약은 출처가 없어 삭제\n[2026-10-13] FSR(2026-08-11): 계선(warm stacked), Singapore. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Warm stacked in Singapore · available\nThe earlier Aker BP Norway entry was unsourced and removed\n[2026-10-13] FSR (2026-08-11): warm stacked, Singapore. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Arabia I",
@@ -1692,12 +1694,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Petrobras 브라질 2025-04~2029-04, 연장 옵션 · 용선 구조(최종 고객 Petrobras)\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Petrobras, Brazil, 2025-04~2029-04. Operating with option to extend; charter arrangement, ultimate customer Petrobras. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Petrobras Brazil Apr 2025–Apr 2029, with option to extend · charter arrangement (ultimate customer Petrobras)\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Petrobras, Brazil, 2025-04–2029-04. Operating with option to extend; charter arrangement, ultimate customer Petrobras. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "Petrobras 브라질 2025-04~2029-04, 연장 옵션 · 용선 구조(최종 고객 Petrobras)\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Petrobras, Brazil, 2025-04~2029-04. Operating with option to extend; charter arrangement, ultimate customer Petrobras. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Petrobras Brazil Apr 2025–Apr 2029, with option to extend · charter arrangement (ultimate customer Petrobras)\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Petrobras, Brazil, 2025-04–2029-04. Operating with option to extend; charter arrangement, ultimate customer Petrobras. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Arabia II",
@@ -1721,12 +1723,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Bunduq UAE 2025-09~2027-01, 연장 옵션\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Bunduq, UAE, 2025-09~2027-01. Operating with option to extend. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Bunduq UAE Sep 2025–Jan 2027, with option to extend\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Bunduq, UAE, 2025-09–2027-01. Operating with option to extend. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "Bunduq UAE 2025-09~2027-01, 연장 옵션\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Bunduq, UAE, 2025-09~2027-01. Operating with option to extend. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Bunduq UAE Sep 2025–Jan 2027, with option to extend\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Bunduq, UAE, 2025-09–2027-01. Operating with option to extend. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Arabia III",
@@ -1750,12 +1752,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Saudi Aramco 2023-09~2028-09, 연장 옵션 · 고심도·고사양(HD/HE) 가능\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Saudi Aramco, Saudi Arabia, 2023-09~2028-09. Operating with option to extend; HD/HE capable. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Saudi Aramco Sep 2023–Sep 2028, with option to extend · HD/HE capable\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Saudi Aramco, Saudi Arabia, 2023-09–2028-09. Operating with option to extend; HD/HE capable. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "Saudi Aramco 2023-09~2028-09, 연장 옵션 · 고심도·고사양(HD/HE) 가능\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Saudi Aramco, Saudi Arabia, 2023-09~2028-09. Operating with option to extend; HD/HE capable. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "verified": "2026-12-07",
+      "data_note_en": "Saudi Aramco Sep 2023–Sep 2028, with option to extend · HD/HE capable\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Saudi Aramco, Saudi Arabia, 2023-09–2028-09. Operating with option to extend; HD/HE capable. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill).\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Norve",
@@ -1764,7 +1766,7 @@
       "water_depth_ft": 400,
       "status": "Idle",
       "operator": null,
-      "location": "Gabon",
+      "location": "Congo",
       "contract_start": null,
       "contract_end": null,
       "day_rate_kusd": null,
@@ -1779,12 +1781,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Vaalco Energy 가봉 2025-11~2026-09 종료\n2026-09-30: 서아프리카 미공개 운영사와 구속력 있는 LOA — 3공(약 245일), 2026-12 중순~2027-08 + 가격 확정 옵션 약 175일 · 확정 개시 전\n[2026-10-13] FSR(2026-08-11) 기준 계약은 2026-09 종료. 이후 상태는 기존 기록 유지. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Vaalco Energy Gabon Nov 2025–Sep 2026 ended\nSep 30, 2026: binding LOA with an undisclosed West Africa operator — 3 wells (~245 days) from mid-Dec 2026 to Aug 2027 plus ~175 days of priced options · not yet commenced\n[2026-10-13] FSR (2026-08-11) contract ended Sep 2026; subsequent status kept from earlier record. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "현재 계약 없음(계약 개시 전), 위치 콩고\n다음: Eni 콩고 2026-12~2027-08(확정), 옵션 ~2028-01 · Noble 계열사에 나용선\n데이레이트 미공시\n[2026-12-07 감사] 가봉 미공개 서아프리카 LOA→Eni 콩고 2026-12~2027-08: FSR(2026-11-18)",
+      "verified": "2026-12-07",
+      "data_note_en": "No current contract (contract not yet started), location Congo\nNext: Eni, Congo, Dec 2026–Aug 2027 (committed), option to Jan 2028 · bareboat chartered to Noble affiliate\nDayrate not disclosed\n[2026-12-07 audit] undisclosed West Africa LOA (Gabon)→Eni Congo Dec 2026–Aug 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Hild",
@@ -1793,7 +1795,7 @@
       "water_depth_ft": 400,
       "status": "Idle",
       "operator": null,
-      "location": "Mexico",
+      "location": "Nigeria",
       "contract_start": null,
       "contract_end": null,
       "day_rate_kusd": null,
@@ -1808,12 +1810,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "계선(warm stacked), 멕시코 · 투입 가능\n이전에 표시된 TotalEnergies 덴마크 계약은 출처가 없어 삭제\n[2026-10-13] FSR(2026-08-11): 계선(warm stacked), Mexico. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Warm stacked in Mexico · available\nThe earlier TotalEnergies Denmark entry was unsourced and removed\n[2026-10-13] FSR (2026-08-11): warm stacked, Mexico. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "현재 계약 없음(계약 개시 전), 위치 나이지리아\n다음: 미공개 운영사 나이지리아 2027-02~2028-02(구속력 있는 LOA), 옵션 ~2029-02\n데이레이트 미공시\n[2026-12-07 감사] 계선 멕시코→나이지리아 LOA 확정(개시 전): FSR(2026-11-18)",
+      "verified": "2026-12-07",
+      "data_note_en": "No current contract (contract not yet started), location Nigeria\nNext: undisclosed operator, Nigeria, Feb 2027–Feb 2028 (binding LOA), option to Feb 2029\nDayrate not disclosed\n[2026-12-07 audit] warm stacked Mexico→binding LOA in Nigeria (not yet started): per FSR (2026-11-18)"
     },
     {
       "name": "Borr Skald",
@@ -1824,7 +1826,7 @@
       "operator": "Vestigo Petroleum",
       "location": "Malaysia",
       "contract_start": "2026-05",
-      "contract_end": "2026-11",
+      "contract_end": "2027-01",
       "day_rate_kusd": null,
       "specs": {
         "build_year": 2018,
@@ -1837,12 +1839,12 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "data_note": "Vestigo Petroleum(말레이시아) 2026-05 말 개시, 2026-05~11, 연장 옵션\n데이레이트 미공시\n[2026-10-13] FSR(2026-08-11): Vestigo Petroleum, Malaysia, 2026-05~2026-11. Operating with option to extend. Dayrate 미공시. 사양은 FSR 기준으로 정정(기존 사양 블록은 출처 없는 일괄 입력).",
-      "verified": "2026-10-13",
-      "data_note_en": "Started with Vestigo Petroleum (Malaysia) late May 2026, May–Nov 2026, with option to extend\nDayrate not disclosed\n[2026-10-13] FSR (2026-08-11): Vestigo Petroleum, Malaysia, 2026-05–2026-11. Operating with option to extend. Dayrate not disclosed. Specs corrected to the FSR (the previous specs block was an unsourced blanket fill)."
+      "data_note": "Vestigo Petroleum 말레이시아 2026-05~2027-01 (옵션 행사)\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2026-11→2027-01: FSR(2026-11-18)",
+      "verified": "2026-12-07",
+      "data_note_en": "Vestigo Petroleum Malaysia May 2026–Jan 2027 (option exercised)\nDayrate not disclosed\n[2026-12-07 audit] contract end Nov 2026→Jan 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Tidal Action",
@@ -3846,18 +3848,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "Eni",
       "location": "Netherlands",
       "contract_start": "2025-12",
-      "contract_end": "2026-12",
+      "contract_end": "2027-09",
       "day_rate_kusd": null,
-      "data_note": "Eni 네덜란드 2025-12~2026-12, 연장 옵션 · Noble 계열사에 나용선(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "Eni Netherlands Dec 2025–Dec 2026, with option to extend · bareboat-chartered to a Noble affiliate (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "Eni 네덜란드 2025-12~2027-09(연장), 옵션 ~2028-06 · Noble 계열사에 나용선\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2026-12→2027-09: FSR(2026-11-18)",
+      "data_note_en": "Eni Netherlands Dec 2025–Sep 2027 (extended), option to Jun 2028 · bareboat chartered to Noble affiliate\nDayrate not disclosed\n[2026-12-07 audit] contract end Dec 2026→Sep 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Forseti",
@@ -3875,18 +3877,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "Noble Corp (bareboat charter)",
       "location": "UAE",
       "contract_start": "2025-12",
       "contract_end": "2026-12",
       "day_rate_kusd": null,
-      "data_note": "Noble 계열사에 나용선, UAE 2025-12~2026-12(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "Bareboat-chartered to a Noble affiliate, UAE, Dec 2025–Dec 2026 (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "Noble 계열사에 나용선, UAE 2025-12~2026-12(FSR 2026-08-11)\n데이레이트 미공시\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "Bareboat-chartered to a Noble affiliate, UAE, Dec 2025–Dec 2026 (FSR 2026-08-11)\nDayrate not disclosed\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Galar",
@@ -3904,18 +3906,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "PEMEX",
       "location": "Mexico",
       "contract_start": "2024-04",
       "contract_end": "2030-05",
       "day_rate_kusd": null,
-      "data_note": "PEMEX 멕시코 2024-04~2030-05 · 멕시코 합작사 경유 나용선(최종 고객 PEMEX)(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "PEMEX Mexico Apr 2024–May 2030 · bareboat charter via a Mexican JV (ultimate customer PEMEX) (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "PEMEX 멕시코 2024-04~2030-05 · 멕시코 합작사 경유 나용선(최종 고객 PEMEX)(FSR 2026-08-11)\n데이레이트 미공시\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "PEMEX Mexico Apr 2024–May 2030 · bareboat charter via a Mexican JV (ultimate customer PEMEX) (FSR 2026-08-11)\nDayrate not disclosed\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Gersemi",
@@ -3933,18 +3935,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "PEMEX",
       "location": "Mexico",
       "contract_start": "2024-01",
       "contract_end": "2030-05",
       "day_rate_kusd": null,
-      "data_note": "PEMEX 멕시코 2024-01~2030-05 · 멕시코 합작사 경유 나용선(최종 고객 PEMEX)(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "PEMEX Mexico Jan 2024–May 2030 · bareboat charter via a Mexican JV (ultimate customer PEMEX) (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "PEMEX 멕시코 2024-01~2030-05 · 멕시코 합작사 경유 나용선(최종 고객 PEMEX)(FSR 2026-08-11)\n데이레이트 미공시\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "PEMEX Mexico Jan 2024–May 2030 · bareboat charter via a Mexican JV (ultimate customer PEMEX) (FSR 2026-08-11)\nDayrate not disclosed\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Grid",
@@ -3962,18 +3964,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "Halliburton",
       "location": "Angola",
       "contract_start": "2026-03",
-      "contract_end": "2026-11",
+      "contract_end": "2026-12",
       "day_rate_kusd": null,
-      "data_note": "Halliburton 앙골라 2026-03~11, 연장 옵션(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "Halliburton Angola Mar–Nov 2026, with option to extend (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "Halliburton 앙골라 2026-03~2026-12\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2026-11→2026-12: FSR(2026-11-18)",
+      "data_note_en": "Halliburton Angola Mar 2026–Dec 2026\nDayrate not disclosed\n[2026-12-07 audit] contract end Nov 2026→Dec 2026: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Gunnlod",
@@ -3991,18 +3993,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "PVEP-NCS",
       "location": "Vietnam",
       "contract_start": "2026-08",
       "contract_end": "2027-04",
       "day_rate_kusd": null,
-      "data_note": "PVEP-NCS 베트남 2026-08~2027-04, 연장 옵션 · 직전 TLJOC 2026-05~08(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "PVEP-NCS Vietnam Aug 2026–Apr 2027, with option to extend · follows TLJOC May–Aug 2026 (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "PVEP-NCS 베트남 2026-08~2027-04, 연장 옵션 · 직전 TLJOC 2026-05~08(FSR 2026-08-11)\n데이레이트 미공시\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "PVEP-NCS Vietnam Aug 2026–Apr 2027, with option to extend · follows TLJOC May–Aug 2026 (FSR 2026-08-11)\nDayrate not disclosed\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Mist",
@@ -4020,18 +4022,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "Sarawak Shell",
       "location": "Malaysia",
       "contract_start": "2026-10",
-      "contract_end": "2026-11",
+      "contract_end": "2026-12",
       "day_rate_kusd": null,
-      "data_note": "Sarawak Shell 말레이시아 2026-10~11(LOA) · 직전 Valeura Energy 태국 2023-12~2026-08(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "Sarawak Shell Malaysia Oct–Nov 2026 (LOA) · follows Valeura Energy Thailand Dec 2023–Aug 2026 (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "Sarawak Shell 말레이시아 2026-10~2026-12\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2026-11→2026-12: FSR(2026-11-18)",
+      "data_note_en": "Sarawak Shell Malaysia Oct 2026–Dec 2026\nDayrate not disclosed\n[2026-12-07 audit] contract end Nov 2026→Dec 2026: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Natt",
@@ -4049,18 +4051,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "SNEPCO",
       "location": "Nigeria",
       "contract_start": "2026-04",
-      "contract_end": "2027-03",
+      "contract_end": "2027-08",
       "day_rate_kusd": null,
-      "data_note": "SNEPCO 나이지리아 2026-04~2027-03, 연장 옵션(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "SNEPCO Nigeria Apr 2026–Mar 2027, with option to extend (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "SNEPCO 나이지리아 2026-04~2027-08 (옵션 행사)\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2027-03→2027-08: FSR(2026-11-18)",
+      "data_note_en": "SNEPCO Nigeria Apr 2026–Aug 2027 (option exercised)\nDayrate not disclosed\n[2026-12-07 audit] contract end Mar 2027→Aug 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Njord",
@@ -4078,18 +4080,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "PEMEX",
       "location": "Mexico",
       "contract_start": "2026-05",
       "contract_end": "2028-04",
       "day_rate_kusd": null,
-      "data_note": "PEMEX 멕시코 2026-05~2028-04, 연장 옵션 · 멕시코 합작사 경유 나용선(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "PEMEX Mexico May 2026–Apr 2028, with option to extend · bareboat charter via a Mexican JV (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "PEMEX 멕시코 2026-05~2028-04, 연장 옵션 · 멕시코 합작사 경유 나용선(FSR 2026-08-11)\n데이레이트 미공시\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "PEMEX Mexico May 2026–Apr 2028, with option to extend · bareboat charter via a Mexican JV (FSR 2026-08-11)\nDayrate not disclosed\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Borr Odin",
@@ -4107,18 +4109,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "Undisclosed",
       "location": "USA",
-      "contract_start": "2026-08",
-      "contract_end": "2026-12",
+      "contract_start": "2026-09",
+      "contract_end": "2027-02",
       "day_rate_kusd": null,
-      "data_note": "미공개 운영사 미국 2026-08~12, 연장 옵션(FSR 2026-08-11)\n다음: Cantium 2027-02~07\n데이레이트 미공시",
-      "data_note_en": "Undisclosed operator, USA, Aug–Dec 2026, with option to extend (FSR 2026-08-11)\nNext: Cantium Feb–Jul 2027\nDayrate not disclosed"
+      "data_note": "미공개 운영사 미국 2026-09~2027-02, 옵션 ~2027-04\n다음: Cantium(미국) 2027-04~2027-07, 옵션 ~2029-07\n데이레이트 미공시\n[2026-12-07 감사] 2026-08~2026-12→2026-09~2027-02, 다음 Cantium 2027-02~07→2027-04~07: FSR(2026-11-18)",
+      "data_note_en": "Undisclosed operator, USA, Sep 2026–Feb 2027, option to Apr 2027\nNext: Cantium (USA) Apr 2027–Jul 2027, option to Jul 2029\nDayrate not disclosed\n[2026-12-07 audit] Aug–Dec 2026→Sep 2026–Feb 2027; next Cantium Feb–Jul 2027→Apr–Jul 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Prospector 1",
@@ -4136,18 +4138,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "On Contract",
       "operator": "ONE-Dyas",
       "location": "Netherlands",
       "contract_start": "2025-12",
-      "contract_end": "2027-04",
+      "contract_end": "2027-05",
       "day_rate_kusd": null,
-      "data_note": "ONE-Dyas 네덜란드 2025-12~2027-04, 연장 옵션 · 고심도·고사양(HD/HE) 가능(FSR 2026-08-11)\n데이레이트 미공시",
-      "data_note_en": "ONE-Dyas Netherlands Dec 2025–Apr 2027, with option to extend · HD/HE capable (FSR 2026-08-11)\nDayrate not disclosed"
+      "data_note": "ONE-Dyas 네덜란드 2025-12~2027-05, 옵션 ~2027-12 · 고심도·고사양(HD/HE) 가능\n데이레이트 미공시\n[2026-12-07 감사] 계약 종료 2027-04→2027-05: FSR(2026-11-18)",
+      "data_note_en": "ONE-Dyas Netherlands Dec 2025–May 2027, option to Dec 2027 · HD/HE capable\nDayrate not disclosed\n[2026-12-07 audit] contract end Apr 2027→May 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Sif",
@@ -4165,18 +4167,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026 + Maritime Authority Suriname NTM No.36/2026T",
-      "source_url": "https://mas.sr/?p=36202",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-11-14",
-      "status": "Idle",
-      "operator": null,
+      "verified": "2026-12-07",
+      "status": "On Contract",
+      "operator": "Petronas",
       "location": "Suriname",
-      "contract_start": null,
-      "contract_end": null,
+      "contract_start": "2026-07",
+      "contract_end": "2027-01",
       "day_rate_kusd": null,
-      "data_note": "Petronas 수리남 계약 2026-07~10 종료(수리남 해사청 공지상 시추 2026-10-28까지)\n2026-11-14까지 후속 계약 공시 없음 — 다음 FSR(2026-11-18 예정)에서 재확인\n[2026-11-14 감사] On Contract(Petronas, 수리남, 2026-07~2026-10)→Idle, 운영사·계약 필드 null: FSR(2026-08-11) 행 \"Petronas | Suriname | July-2026 | October-2026 | Operating\"(옵션·후속 계약 없음), 수리남 해사청 NTM 36/2026T 시추 기간 \"July 1st till October 28th, 2026\". 2026-11-14까지 후속 계약 공시 못 찾음(Borr 6-K 2026-09-15·09-30 확인) — 다음 FSR(Q3 실적, 2026-11-18 예정)로 재확인 필요.",
-      "data_note_en": "Petronas Suriname contract Jul–Oct 2026 ended (Suriname maritime notice: drilling until 2026-10-28)\nNo follow-on announced as of 2026-11-14 — re-check at the next FSR (due 2026-11-18)\n[2026-11-14 audit] On Contract (Petronas, Suriname, 2026-07–2026-10) → Idle, operator/contract fields null: FSR (2026-08-11) row \"Petronas | Suriname | July-2026 | October-2026 | Operating\" (no option or follow-on), Maritime Authority Suriname NTM 36/2026T drilling window \"July 1st till October 28th, 2026\". No follow-on contract found as of 2026-11-14 (checked Borr 6-Ks of 2026-09-15 and 09-30) — recheck against the next FSR (Q3 results, expected 2026-11-18)."
+      "data_note": "Petronas 수리남 2026-07~2027-01 · 고심도·고사양(HD/HE) 가능\n데이레이트 미공시\n[2026-12-07 감사] Idle→On Contract, Petronas 2026-07~2027-01(FSR 표기 Operating; 이전 2026-10 종료 판단은 8월 FSR 기준): FSR(2026-11-18)",
+      "data_note_en": "Petronas Suriname Jul 2026–Jan 2027 · HD/HE capable\nDayrate not disclosed\n[2026-12-07 audit] Idle→On Contract, Petronas Jul 2026–Jan 2027 (FSR shows Operating; earlier Oct 2026 end was based on the Aug FSR): per FSR (2026-11-18)"
     },
     {
       "name": "Borr Vali",
@@ -4194,18 +4196,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-11-16",
-      "status": "Idle",
-      "operator": null,
+      "verified": "2026-12-07",
+      "status": "On Contract",
+      "operator": "Mellitah Oil and Gas",
       "location": "Libya",
-      "contract_start": null,
-      "contract_end": null,
+      "contract_start": "2025-03",
+      "contract_end": "2027-09",
       "day_rate_kusd": null,
-      "data_note": "계약 없음(확인된 후속 계약 없음)\n비고: 이전 Mellitah(리비아) 계약 2026-10 종료, 연장 옵션 행사 여부 미공시 — 다음 FSR에서 확인\n데이레이트 미공시\n[2026-11-16 감사] On Contract→Idle: 계약 종료월(2026-10) 경과, 연장·후속 계약 공시 없음(Borr FSR 2026-08-11 이후 신규 FSR 미발표)",
-      "data_note_en": "No contract (no successor contract confirmed)\nNote: prior Mellitah (Libya) contract ended Oct 2026; whether the extension option was exercised is not disclosed — check at the next FSR\nDayrate not disclosed\n[2026-11-16 audit] On Contract→Idle: contract end month (Oct 2026) passed, no extension or follow-on contract disclosed (no new Borr FSR since 2026-08-11)"
+      "data_note": "Mellitah Oil and Gas 리비아 2025-03~2027-09(연장), 옵션 ~2027-12\n데이레이트 미공시\n[2026-12-07 감사] Idle→On Contract, 2027-09까지 연장: FSR(2026-11-18)",
+      "data_note_en": "Mellitah Oil and Gas Libya Mar 2025–Sep 2027 (extended), option to Dec 2027\nDayrate not disclosed\n[2026-12-07 audit] Idle→On Contract, extended to Sep 2027: per FSR (2026-11-18)"
     },
     {
       "name": "Borr Freyja",
@@ -4223,18 +4225,18 @@
         "variable_deck_load_t": null,
         "generation": "Premium"
       },
-      "source": "Borr Drilling Fleet Status Report, Aug 11 2026",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126032598/ef20080031_ex99-3.htm",
+      "source": "Borr Drilling Fleet Status Report, Nov 18 2026",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001715497/000114036126044994/ef20085971_ex99-3.htm",
       "confidence": "high",
-      "verified": "2026-10-13",
+      "verified": "2026-12-07",
       "status": "Idle",
       "operator": null,
       "location": "Singapore",
       "contract_start": null,
       "contract_end": null,
       "day_rate_kusd": null,
-      "data_note": "계선(warm stacked), 싱가포르(FSR 2026-08-11)",
-      "data_note_en": "Warm stacked in Singapore (FSR 2026-08-11)"
+      "data_note": "계선(warm stacked), 싱가포르(FSR 2026-08-11)\n[2026-12-07 감사] 변경 없음: FSR(2026-11-18)로 재확인",
+      "data_note_en": "Warm stacked in Singapore (FSR 2026-08-11)\n[2026-12-07 audit] No change: reconfirmed against FSR (2026-11-18)"
     },
     {
       "name": "Valaris 123",
