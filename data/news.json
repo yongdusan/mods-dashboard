@@ -1,8 +1,81 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "update_frequency": "Weekly review + ad hoc for major contracts, earnings and project milestones",
   "update_frequency_ko": "주 1회 정기 점검 + 주요 계약/실적/프로젝트 이벤트 발생 시 수시 업데이트",
   "items": [
+    {
+      "id": 169,
+      "date": "2026-12-04",
+      "sector": "E&P/CAPEX",
+      "category": "Outlook",
+      "title": "Chevron to Raise Overseas Upstream Investment, Curb US Shale Spending",
+      "summary": "셰브론이 2027년 총 자본지출을 185~195억 달러로 제시했다(2026년 180~190억 달러). 해외 업스트림은 101~105억 달러로 늘리고 미국 업스트림은 69~71억 달러로 줄이며, 글로벌 오프쇼어 투자는 약 70억 달러에서 약 90억 달러로 확대해 멕시코만·가이아나·서아프리카 프로젝트를 지원한다.",
+      "summary_en": "Chevron guided 2027 organic capex at $18.5–19.5B (2026: $18–19B). International upstream rises to $10.1–10.5B while US upstream falls to $6.9–7.1B; global offshore spending grows from about $7B to about $9B, supporting Gulf of America, Guyana and West Africa projects.",
+      "companies": [
+        "Chevron"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/chevron_to_raise_overseas_upstream_investment_curb_us_shale_spending-04-dec-2026-185242-article/"
+    },
+    {
+      "id": 170,
+      "date": "2026-12-03",
+      "sector": "E&P/CAPEX",
+      "category": "Outlook",
+      "title": "ExxonMobil Says Growth Plans Next Year Hinge on Hormuz Reopening",
+      "summary": "엑손모빌은 2027년 업스트림 생산량을 약 500만 boepd(퍼미안 200만 boepd 포함)로 전망했으며, 이는 호르무즈 해협이 2027년 내내 완전히 열려 있다는 가정에 근거한다. 2027년 투자 가이던스는 280~300억 달러이고, 스타브룩 블록 총생산은 2027년 일 100만 배럴을 넘을 것으로 예상했다.",
+      "summary_en": "ExxonMobil expects 2027 upstream output of about 5 MMboepd (including 2 MMboepd from the Permian), assuming the Strait of Hormuz stays fully open throughout 2027. 2027 spending guidance is $28–30B, and Stabroek gross output is expected to exceed 1 million b/d in 2027.",
+      "companies": [
+        "ExxonMobil"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/exxonmobil_says_growth_plans_next_year_hinge_on_hormuz_reopening-03-dec-2026-185231-article/"
+    },
+    {
+      "id": 171,
+      "date": "2026-12-01",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "Petronas Takes Over Vietnamese Gas Field from ExxonMobil",
+      "summary": "페트로나스가 자회사 PC Vietnam을 통해 엑손모빌이 운영하던 베트남 해상 117·118·119 광구의 운영권을 인수했다. 118 광구의 Ca Voi Xanh(Blue Whale) 가스전은 페트로베트남 추정 투자비 39억 달러, 회수 가능 가스 248 bcm 규모이며, 지분은 PCVL 53.75%, Petrovietnam 25%, PVEP 21.25%다.",
+      "summary_en": "Petronas, via PC Vietnam, took over operatorship of offshore Vietnam Blocks 117, 118 and 119 from ExxonMobil. The Ca Voi Xanh (Blue Whale) field in Block 118 has Petrovietnam-estimated investment needs of $3.9B and 248 bcm of recoverable gas; stakes are PCVL 53.75% (operator), Petrovietnam 25% and PVEP 21.25%.",
+      "companies": [
+        "Petronas",
+        "ExxonMobil"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/petronas_takes_over_vietnamese_gas_field_from_exxonmobil-01-dec-2026-185206-article/"
+    },
+    {
+      "id": 172,
+      "date": "2026-11-30",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "Chevron, Woodside Complete Swap of Aussie LNG Stakes",
+      "summary": "셰브론이 우드사이드의 Wheatstone 13% 지분과 Julimar-Brunello 65% 운영 지분을 확보해 Wheatstone 지분이 77.14%가 됐고, 우드사이드는 셰브론의 North West Shelf 16.67%와 Angel CCS 20%를 받았다. 셰브론은 우드사이드에 7억 5,700만 달러를 지급했으며 최대 1억 달러의 조건부 지급이 추가된다.",
+      "summary_en": "Chevron took Woodside's 13% Wheatstone stake and 65% operating stake in Julimar-Brunello, lifting its Wheatstone interest to 77.14%; Woodside received Chevron's 16.67% North West Shelf stake and 20% of Angel CCS. Chevron paid Woodside $757M, with up to $100M in contingent payments.",
+      "companies": [
+        "Chevron",
+        "Woodside"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/chevron_woodside_complete_swap_of_aussie_lng_stakes-30-nov-2026-185193-article/"
+    },
+    {
+      "id": 173,
+      "date": "2026-11-30",
+      "sector": "FPSO/FLNG",
+      "category": "Earnings",
+      "title": "BW Offshore Boosts Earnings Outlook",
+      "summary": "BW Offshore가 2026년 EBITDA 가이던스 하단을 올려 2억 6,000만~2억 8,000만 달러(기존 2억 5,000만~2억 8,000만 달러)로 제시했으며, 이는 2월 가이던스(3억 4,000만~3억 7,000만 달러)에는 못 미친다. BW Opal(Santos Barossa)은 10월 명목 수출 용량에 도달했으나 실질 완공은 2027년 2분기로 지연됐고, 완공 후 연간 EBITDA 기여는 2억 6,500만~2억 7,500만 달러로 예상된다.",
+      "summary_en": "BW Offshore narrowed its 2026 EBITDA guidance to $260–280M (from $250–280M), still below the $340–370M given in February. BW Opal (Santos Barossa) reached nameplate export capacity in October, but practical completion is delayed to Q2 2027; it is expected to add $265–275M of annual EBITDA afterward.",
+      "companies": [
+        "BW Offshore",
+        "Santos"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/bw_offshore_boosts_earnings_outlook-30-nov-2026-185197-article/"
+    },
     {
       "id": 167,
       "date": "2026-11-26",
@@ -1850,84 +1923,6 @@
       "source": "Offshore Energy",
       "url": "https://www.offshore-energy.biz/hanwha-ocean-built-fpsos-oil-offloading-opens-revenue-flows-for-petrobras/",
       "summary_en": "P-79, the eighth FPSO at Búzios, completed its first oil offloading on 30 May after first oil on 1 May, starting revenue for Petrobras. Hanwha Ocean performed the EPC for hull and topsides; the unit left Geoje in November 2025 and reached the field in February 2026.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 54,
-      "date": "2026-06-09",
-      "sector": "FPSO/FLNG",
-      "category": "Fleet",
-      "title": "Vaalco Energy Restarts Baobab FPSO Production Offshore Côte d'Ivoire",
-      "summary": "VAALCO Energy가 코트디부아르 해상 Baobab 유전(CI-40 블록)의 생산을 재개했다. FPSO Baobab Ivoirien이 두바이에서 9개월간 개수·정비를 마치고 2026 Q2 복귀해 4개 생산정 연결 완료. 잔여 생산정 3기도 조만간 연결 예정이며, 2026 H2 Phase 5 개발시추(생산정 4기 + 주입정 2~3기) 착수 계획.",
-      "companies": [
-        "VAALCO Energy"
-      ],
-      "source": "GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/06/09/3308559/0/en/VAALCO-Energy-Inc-Announces-Baobab-Field-Production-Resumes-After-Successful-FPSO-Refurbishment.html",
-      "summary_en": "VAALCO Energy restarted production at the Baobab field (Block CI-40) offshore Côte d'Ivoire after the FPSO Baobab Ivoirien returned from a nine-month refurbishment in Dubai, with four producers online and three more to follow; a Phase 5 development drilling program is planned for H2 2026."
-    },
-    {
-      "id": 47,
-      "date": "2026-06-05",
-      "sector": "FPSO/FLNG",
-      "category": "Contract",
-      "title": "Samsung Heavy Industries launches Cedar LNG's FLNG for Canada",
-      "summary": "삼성중공업 거제조선소가 캐나다 브리티시컬럼비아 Kitimat에 투입될 40억 달러 규모 Cedar LNG 프로젝트의 FLNG 'Megúgu' 진수식을 열었습니다. 상부 모듈 설치와 LNG 탱크 작업을 거쳐 2028년 상반기 인도 예정입니다.",
-      "companies": [
-        "Samsung Heavy Industries",
-        "Cedar LNG"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/canadas-4b-hydro-powered-lng-project-advances-with-flng-launch-at-samsung-heavy-industries/",
-      "summary_en": "Samsung Heavy Industries launched the FLNG Megúgu for the $4 billion Cedar LNG project at its Geoje yard. The unit, to be deployed off Kitimat, British Columbia, will be completed with topside modules and LNG tanks for delivery in H1 2028.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 46,
-      "date": "2026-06-05",
-      "sector": "FPSO/FLNG",
-      "category": "Contract",
-      "title": "Karoon takes over operatorship of FPSO Cidade de Itajaí from Altera & Ocyan",
-      "summary": "Karoon Energy가 2025년 4월 인수한 브라질 Baúna(BM-S-40) 유전의 FPSO Cidade de Itajaí 운영권을 2026년 5월 말 Altera·Ocyan 합작사(A&O)로부터 넘겨받았습니다.",
-      "companies": [
-        "Karoon Energy",
-        "Altera Infrastructure",
-        "Ocyan"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/altera-ocyan-jv-passes-fpso-operatorship-baton-to-karoon/",
-      "summary_en": "Karoon Energy took over operatorship of the FPSO Cidade de Itajaí at the Baúna field (BM-S-40) offshore Brazil from the Altera & Ocyan joint venture at the end of May 2026, after buying the vessel in April 2025.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 45,
-      "date": "2026-06-05",
-      "sector": "FPSO/FLNG",
-      "category": "M&A",
-      "title": "SBM Offshore to sell 45% of FSO Chalchi (Trion) to NYK",
-      "summary": "SBM Offshore가 멕시코만 Trion 심해 유전에 투입될 신조 FSO Chalchi의 임대·운영 특수목적법인 지분 45%를 NYK에 매각하기로 했습니다. SBM은 55%로 최대주주를 유지하며, 거래는 선결 조건과 승인이 필요합니다.",
-      "companies": [
-        "SBM Offshore",
-        "Nippon Yusen Kabushiki Kaisha"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/sbm-offshore-shedding-partial-stake-in-gulf-of-mexico-bound-fso/",
-      "summary_en": "SBM Offshore agreed to sell NYK a 45% interest in the special purpose companies that will lease and operate the newbuild FSO Chalchi for the Trion deepwater project in the Gulf of Mexico. SBM keeps 55%; the deal is subject to conditions and approvals.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 48,
-      "date": "2026-06-04",
-      "sector": "FPSO/FLNG",
-      "category": "Contract",
-      "title": "Delfin Midstream takes FID on first FLNG for Delfin LNG (4.4 mtpa)",
-      "summary": "Delfin Midstream이 미국 루이지애나 해상 Delfin LNG의 첫 FLNG에 최종투자결정을 내렸습니다(약 50억 달러). 연 440만 톤으로 세계 최대 FLNG이자 미국 첫 부유식 액화설비가 됩니다.",
-      "companies": [
-        "Delfin Midstream"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/worlds-largest-flng-crosses-the-fid-finish-line-with-5-billion-committed/",
-      "summary_en": "Delfin Midstream took FID on the first FLNG vessel for its Delfin LNG project offshore Louisiana (about $5 billion committed). At 4.4 mtpa it will be the world's largest FLNG and the first floating liquefaction facility in the United States.",
       "fact_checked": "2026-10-08"
     }
   ],
