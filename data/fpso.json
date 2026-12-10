@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-12-10",
   "data_quality": {
     "contractors": {
       "confidence": "medium",
@@ -16,7 +16,9 @@
     "review_2026_10_13": "외부 검토 시트(FPSO 건조 야드 73척) 대조 반영: 출처가 있는 high/medium 행의 선체·통합 야드를 detail.yard에 기록(표본 5척 원문 확인 — 모두 시트가 맞음). 'BW Connector'·'Yinson FPSO John Agyekum Kufuor II'는 실재 확인 안 돼 삭제(Pecan FPSO는 Pecan Energies가 Ocean Yield로부터 매입한 별개 선박). FPSO John Agyekum Kufuor의 유전·인도연도 오류 정정.",
     "review_2026_10_13_en": "Applied an external review sheet (build yards for 73 FPSOs): hull and integration yards from sourced high/medium rows recorded in detail.yard (5 vessels spot-checked against sources — the sheet was right in all). 'BW Connector' and 'Yinson FPSO John Agyekum Kufuor II' removed as unverifiable (the Pecan FPSO is a separate vessel bought by Pecan Energies from Ocean Yield). Corrected field and delivery year for FPSO John Agyekum Kufuor.",
     "removed_2026_10_13": "운영 종료 선박 삭제: FPSO Cidade do Rio de Janeiro MV14 — 용선 2007-01~2019-11 종료, 해체(MODEC); FPSO Cidade de Niterói MV18 — 용선 2009-02~2026-05 종료, 해체(MODEC)",
-    "removed_2026_10_13_en": "Removed vessels no longer operating: FPSO Cidade do Rio de Janeiro MV14 — charter Jan 2007–Nov 2019 ended, decommissioned (MODEC); FPSO Cidade de Niterói MV18 — charter Feb 2009–May 2026 ended, decommissioned (MODEC)"
+    "removed_2026_10_13_en": "Removed vessels no longer operating: FPSO Cidade do Rio de Janeiro MV14 — charter Jan 2007–Nov 2019 ended, decommissioned (MODEC); FPSO Cidade de Niterói MV18 — charter Feb 2009–May 2026 ended, decommissioned (MODEC)",
+    "review_2026_12_10": "Errea Wittu(Uaru) first oil 2026-11-16 → On Production. SBM·Golar 3분기 자료 순환 대조(backlog 미공개로 값 유지). 감사 확인: BW Catcher(계약 연장 일치). 미확인(verified 유지): BW Adolo, Espoir Ivoirien, Ngujima-Yin, Prelude FLNG.",
+    "review_2026_12_10_en": "Errea Wittu (Uaru) first oil 2026-11-16 → On Production. SBM and Golar cross-checked against Q3 materials (no backlog disclosed, values kept). Audit confirmed: BW Catcher (extension matches). Not confirmed (verified unchanged): BW Adolo, Espoir Ivoirien, Ngujima-Yin, Prelude FLNG."
   },
   "market_summary": {
     "active_fleet": 185,
@@ -45,10 +47,10 @@
       "source": "SBM Offshore Half Year 2026 Earnings (Aug 6, 2026) — pro-forma directional backlog",
       "as_of": "2026-06-30",
       "source_url": "https://www.globenewswire.com/news-release/2026/08/06/3339924/0/en/SBM-Offshore-Half-Year-2026-Earnings.html",
-      "notes": "세계 최대 FPSO 임대 사업자 · Fast4Ward 표준 선체\n건조 중인 자사 임대 신조 없음 — Jaguar는 ExxonMobil 매각 후 운영, GranMorgu는 TotalEnergies 턴키, SEAP I·II는 Petrobras 소유(SBM 건조·운영)\n수주잔고: 2026년 상반기 pro-forma $35.6B · 2026 가이던스 매출 약 $7.6B, EBITDA 약 $1.9B\n[2026-10-13 정정] 건조 중인 L&O(임대) 신조 없음 — Jaguar는 ExxonMobil 매각 후 운영, GranMorgu는 TotalEnergies 턴키, SEAP I·II(P-81·P-87)는 Petrobras 소유·SBM 건조+O&M. Kaminho는 Saipem EPC로 SBM과 무관. One Guyana sold to ExxonMobil Q1 2026. [2026-10-08] backlog 38.9→35.6 정정·갱신: FY2025 실제 directional backlog는 $31.1B(기존 38.9는 오기), H1 2026 pro-forma $35.6B(+14%). 2026 가이던스 상향: directional revenue ~$7.6B, EBITDA ~$1.9B. [2026-10-13] 보유 13→12: Liza Unity는 2023-11 ExxonMobil 매입(SBM 운영만). [2026-10-13] 보유 12→11: P-57은 Petrobras 턴키 공급 선박.",
+      "notes": "세계 최대 FPSO 임대 사업자 · Fast4Ward 표준 선체\n건조 중인 자사 임대 신조 없음 — Jaguar는 ExxonMobil 매각 후 운영, GranMorgu는 TotalEnergies 턴키, SEAP I·II는 Petrobras 소유(SBM 건조·운영)\n수주잔고: 2026년 상반기 pro-forma $35.6B · 2026 가이던스(3분기 상향) directional 매출 약 $7.9B, EBITDA $1.95B 초과 · 3분기 말 순부채 $3.6B(3분기 발표는 backlog 미공개)\n[2026-10-13 정정] 건조 중인 L&O(임대) 신조 없음 — Jaguar는 ExxonMobil 매각 후 운영, GranMorgu는 TotalEnergies 턴키, SEAP I·II(P-81·P-87)는 Petrobras 소유·SBM 건조+O&M. Kaminho는 Saipem EPC로 SBM과 무관. One Guyana sold to ExxonMobil Q1 2026. [2026-10-08] backlog 38.9→35.6 정정·갱신: FY2025 실제 directional backlog는 $31.1B(기존 38.9는 오기), H1 2026 pro-forma $35.6B(+14%). 2026 가이던스 상향: directional revenue ~$7.6B, EBITDA ~$1.9B. [2026-10-13] 보유 13→12: Liza Unity는 2023-11 ExxonMobil 매입(SBM 운영만). [2026-10-13] 보유 12→11: P-57은 Petrobras 턴키 공급 선박.\n[2026-12-10 확인] 3분기 Trading Update(2026-11-12): backlog 수치 미공개 → H1 $35.6B 유지. 선단 변동: One Guyana 2026-02 매각, Aseng·Thunder Hawk 2025Q4 제외, Capixaba 해체 완료.",
       "newbuilds_owned": 0,
       "newbuilds_operated": 0,
-      "notes_en": "World's largest FPSO lessor · Fast4Ward standardized hull\nNo lease newbuilds under construction — Jaguar sold to ExxonMobil (SBM operates), GranMorgu turnkey for TotalEnergies, SEAP I & II owned by Petrobras (SBM builds and operates)\nBacklog: H1 2026 pro-forma $35.6B · 2026 guidance revenue ~$7.6B, EBITDA ~$1.9B\n[Corrected 2026-10-13] No L&O (lease) newbuilds under construction — Jaguar is sold to ExxonMobil and then operated, GranMorgu is a TotalEnergies turnkey, SEAP I/II (P-81, P-87) are Petrobras-owned with SBM build + O&M. Kaminho is a Saipem EPC, unrelated to SBM. One Guyana sold to ExxonMobil Q1 2026. [2026-10-08] Backlog corrected/updated 38.9→35.6: actual FY2025 directional backlog was $31.1B (previous 38.9 was an error); H1 2026 pro-forma $35.6B (+14%). 2026 guidance raised: directional revenue ~$7.6B, EBITDA ~$1.9B. [2026-10-13] Owned 13→12: Liza Unity was bought by ExxonMobil in Nov 2023 (SBM operates only). [2026-10-13] Owned 12→11: P-57 was a turnkey supply to Petrobras."
+      "notes_en": "World's largest FPSO lessor · Fast4Ward standardized hull\nNo lease newbuilds under construction — Jaguar sold to ExxonMobil (SBM operates), GranMorgu turnkey for TotalEnergies, SEAP I & II owned by Petrobras (SBM builds and operates)\nBacklog: H1 2026 pro-forma $35.6B · 2026 guidance (raised in Q3) directional revenue ~$7.9B, EBITDA above $1.95B · net debt $3.6B at end-Q3 (Q3 update gives no backlog)\n[Corrected 2026-10-13] No L&O (lease) newbuilds under construction — Jaguar is sold to ExxonMobil and then operated, GranMorgu is a TotalEnergies turnkey, SEAP I/II (P-81, P-87) are Petrobras-owned with SBM build + O&M. Kaminho is a Saipem EPC, unrelated to SBM. One Guyana sold to ExxonMobil Q1 2026. [2026-10-08] Backlog corrected/updated 38.9→35.6: actual FY2025 directional backlog was $31.1B (previous 38.9 was an error); H1 2026 pro-forma $35.6B (+14%). 2026 guidance raised: directional revenue ~$7.6B, EBITDA ~$1.9B. [2026-10-13] Owned 13→12: Liza Unity was bought by ExxonMobil in Nov 2023 (SBM operates only). [2026-10-13] Owned 12→11: P-57 was a turnkey supply to Petrobras.\n[2026-12-10 check] Q3 trading update (2026-11-12): no backlog figure disclosed → H1 $35.6B kept. Fleet changes: One Guyana sold Feb 2026, Aseng and Thunder Hawk left in Q4 2025, Capixaba recycling completed."
     },
     {
       "name": "MODEC",
@@ -127,10 +129,10 @@
       "source": "Golar LNG Q2 2026 Interim Results (Sep 2026) — EBITDA backlog",
       "as_of": "2026-06-30",
       "source_url": "https://www.sec.gov/Archives/edgar/data/0001207179/000117184326005483/exh_991.htm",
-      "notes": "첫 상업 FLNG 운영사 · FLNG Gimi 가동(bp GTA)\nFLNG Hilli: 카메룬 계약 2026년 3분기 종료 후 아르헨티나(SESA, 2027~)로 재배치\n건조 중: MkII 3호기 Esperanza(2027년 말 인도) + 4호기(2029년 말 인도, 2026-08 발주) · EBITDA 수주잔고 $16.6B(2026년 2분기)\n[2026-10-08] Q2 2026 기준 EBITDA backlog $16.6B(자산별 합산: Hilli $5.7B + Esperanza $8.0B + Gimi $2.9B Golar 지분, 헤드라인 ~$17B)(Hilli·Gimi·Esperanza, 2045까지, commodity upside 제외).",
+      "notes": "첫 상업 FLNG 운영사 · FLNG Gimi 가동(bp GTA)\nFLNG Hilli: 카메룬 계약 2026년 3분기 종료 후 아르헨티나(SESA, 2027~)로 재배치\n건조 중: MkII 3호기 Esperanza(2027년 말 인도) + 4호기(2029년 말 인도, 2026-08 발주) · EBITDA 수주잔고 $16.6B(2026년 2분기)\n[2026-10-08] Q2 2026 기준 EBITDA backlog $16.6B(자산별 합산: Hilli $5.7B + Esperanza $8.0B + Gimi $2.9B Golar 지분, 헤드라인 ~$17B)(Hilli·Gimi·Esperanza, 2045까지, commodity upside 제외).\n[2026-12-10 확인] Golar 3분기(2026-11-19): 합산 backlog 총계 미공개(Esperanza $8B·Hilli $5.7B·Gimi $2.8B 개별 공시) → 16.6(2026-06-30) 유지.",
       "newbuilds_owned": 2,
       "newbuilds_operated": 0,
-      "notes_en": "First commercial FLNG operator · FLNG Gimi in service (bp GTA)\nFLNG Hilli: Cameroon contract ended Q3 2026, redeploying to Argentina (SESA, from 2027)\nUnder construction: MkII #3 Esperanza (delivery end-2027) + #4 (delivery end-2029, ordered Aug 2026) · EBITDA backlog $16.6B (Q2 2026)\n[2026-10-08] EBITDA backlog $16.6B as of Q2 2026 (sum by asset: Hilli $5.7B + Esperanza $8.0B + Gimi $2.9B Golar share; headline ~$17B) (Hilli, Gimi, Esperanza, through 2045, excluding commodity upside)."
+      "notes_en": "First commercial FLNG operator · FLNG Gimi in service (bp GTA)\nFLNG Hilli: Cameroon contract ended Q3 2026, redeploying to Argentina (SESA, from 2027)\nUnder construction: MkII #3 Esperanza (delivery end-2027) + #4 (delivery end-2029, ordered Aug 2026) · EBITDA backlog $16.6B (Q2 2026)\n[2026-10-08] EBITDA backlog $16.6B as of Q2 2026 (sum by asset: Hilli $5.7B + Esperanza $8.0B + Gimi $2.9B Golar share; headline ~$17B) (Hilli, Gimi, Esperanza, through 2045, excluding commodity upside).\n[2026-12-10 check] Golar Q3 (2026-11-19): no consolidated backlog total (Esperanza $8B, Hilli $5.7B, Gimi $2.8B disclosed separately) → 16.6 (2026-06-30) kept."
     },
     {
       "name": "Petrobras",
@@ -668,7 +670,7 @@
       "contract_end": "2030-12",
       "status": "On Production",
       "year_delivered": 2017,
-      "notes": "영국 북해 Catcher 지역 · 고객 Harbour Energy\n계약 2018~2025 확정 후 2030년 말까지 연장(BW 2026년 2분기) · 옵션 ~2043\n[2026-10-13 감사] BW 선단 페이지: 고객 Repsol→Harbour Energy, 원유 60k·저장 0.65 확인, 가스 30→60 MMscfd. 계약 2018~2025 확정(옵션 ~2043), 2030년 말까지 연장(BW 2026 2분기). 수심 170m은 출처 없어 null.",
+      "notes": "영국 북해 Catcher 지역 · 고객 Harbour Energy\n계약 2018~2025 확정 후 2030년 말까지 연장(BW 2026년 2분기) · 옵션 ~2043\n[2026-10-13 감사] BW 선단 페이지: 고객 Repsol→Harbour Energy, 원유 60k·저장 0.65 확인, 가스 30→60 MMscfd. 계약 2018~2025 확정(옵션 ~2043), 2030년 말까지 연장(BW 2026 2분기). 수심 170m은 출처 없어 null.\n[2026-12-10 확인] BW Offshore 2026-05-07 공시: 계약 연장 2030-12-31(±6개월), 2026-02-01 발효 — 기존 값 일치.",
       "detail": {
         "hull_type": "신조 FPSO (IHI 아이치 선체 + 싱가포르 통합)",
         "yard": "Hull: IHI Corporation Aichi Works, Japan · Topsides/integration: Keppel Shipyard, Singapore",
@@ -696,9 +698,9 @@
         "yard_source_url": "https://www.offshore-energy.biz/japans-ihi-confirms-catcher-fpso-award/",
         "yard_confidence": "high"
       },
-      "notes_en": "Catcher area, UK North Sea · client Harbour Energy\nFirm 2018–2025, extended to end-2030 (BW Q2 2026) · options to ~2043\n[2026-10-13 audit] BW fleet page: client Repsol→Harbour Energy; confirmed 60k oil and 0.65 storage; gas 30→60 MMscfd. Contract 2018–2025 firm (options to ~2043), extended to end-2030 (BW Q2 2026). 170m WD unsourced → null.",
+      "notes_en": "Catcher area, UK North Sea · client Harbour Energy\nFirm 2018–2025, extended to end-2030 (BW Q2 2026) · options to ~2043\n[2026-10-13 audit] BW fleet page: client Repsol→Harbour Energy; confirmed 60k oil and 0.65 storage; gas 30→60 MMscfd. Contract 2018–2025 firm (options to ~2043), extended to end-2030 (BW Q2 2026). 170m WD unsourced → null.\n[2026-12-10 check] BW Offshore announcement of 2026-05-07: extension to 2030-12-31 (±6 months), effective 2026-02-01 — matches existing value.",
       "source_url": "https://bwoffshore.com/our-assets",
-      "verified": "2026-10-13"
+      "verified": "2026-12-10"
     },
     {
       "name": "BW Adolo",
@@ -884,7 +886,7 @@
       "contract_end": "2047",
       "status": "Redeployment",
       "year_delivered": 2018,
-      "notes": "세계 최초 상업 운전 FLNG · 공칭 2.45 MTPA\n카메룬(Perenco/SNH) 8년 계약 2026년 3분기 종료 → 싱가포르 개조 후 아르헨티나 Gulf of San Matías에서 SESA와 20년 계약(2027년 개시 예정, SESA는 12년으로 단축 가능)\n[2026-10-13 감사] 상태 On Production→재배치: 카메룬(Perenco/SNH) 8년 계약 2026 3분기 종료, 싱가포르 개조 후 아르헨티나 Gulf of San Matías에서 SESA와 20년 계약(2027 개시 예정, SESA는 12년으로 단축 가능). 공칭 2.45 MTPA. 기존 가스 190·수심 100m·계약 종료 2034는 출처 없거나 틀려 정정/null.",
+      "notes": "세계 최초 상업 운전 FLNG · 공칭 2.45 MTPA\n카메룬(Perenco/SNH) 8년 계약 2026년 3분기 종료 → 싱가포르 개조 후 아르헨티나 Gulf of San Matías에서 SESA와 20년 계약(2027년 개시 예정, SESA는 12년으로 단축 가능)\n[2026-10-13 감사] 상태 On Production→재배치: 카메룬(Perenco/SNH) 8년 계약 2026 3분기 종료, 싱가포르 개조 후 아르헨티나 Gulf of San Matías에서 SESA와 20년 계약(2027 개시 예정, SESA는 12년으로 단축 가능). 공칭 2.45 MTPA. 기존 가스 190·수심 100m·계약 종료 2034는 출처 없거나 틀려 정정/null.\n[2026-12-10 갱신] Golar 3분기(2026-11-19): 카메룬 계약 2026-07-27 종료(156 화물, 가동률 100%), 8월 출항·9월 싱가포르 도착, 개조 예산 $350M(9/30 집행 $110M), 아르헨티나 20년 계약 2027년 하반기 개시 예정.",
       "detail": {
         "hull_type": "Golar MK I FLNG (Moss-type LNG 운반선 전환)",
         "yard": "Hull: Keppel Shipyard, Singapore (conversion of 1975 Moss LNG carrier Hilli) · Topsides/integration: Keppel Shipyard, Singapore",
@@ -908,9 +910,9 @@
         "yard_source_url": "https://www.keppel.com/media/keppel-to-deliver-world-s-first-floating-liquefaction-vessel-conversion/",
         "yard_confidence": "high"
       },
-      "notes_en": "World's first commercially operating FLNG · nameplate 2.45 MTPA\nCameroon (Perenco/SNH) 8-year contract ended Q3 2026 → upgrade in Singapore, then a 20-year SESA contract in Argentina's Gulf of San Matías (from 2027; SESA may shorten to 12 years)\n[2026-10-13 audit] Status On Production→redeployment: 8-year Cameroon contract (Perenco/SNH) ended Q3 2026; after Singapore upgrades, 20-year SESA contract in the Gulf of San Matías, Argentina (start expected 2027; SESA may shorten to 12 years). Nameplate 2.45 MTPA. Previous gas 190, 100m WD and 2034 end unsourced or wrong → corrected/null.",
+      "notes_en": "World's first commercially operating FLNG · nameplate 2.45 MTPA\nCameroon (Perenco/SNH) 8-year contract ended Q3 2026 → upgrade in Singapore, then a 20-year SESA contract in Argentina's Gulf of San Matías (from 2027; SESA may shorten to 12 years)\n[2026-10-13 audit] Status On Production→redeployment: 8-year Cameroon contract (Perenco/SNH) ended Q3 2026; after Singapore upgrades, 20-year SESA contract in the Gulf of San Matías, Argentina (start expected 2027; SESA may shorten to 12 years). Nameplate 2.45 MTPA. Previous gas 190, 100m WD and 2034 end unsourced or wrong → corrected/null.\n[2026-12-10 update] Golar Q3 (2026-11-19): Cameroon contract ended 2026-07-27 (156 cargoes, 100% uptime), left in August and arrived in Singapore in September, $350M modification budget ($110M spent at 9/30), 20-year Argentina contract expected to start H2 2027.",
       "source_url": "https://mfn.se/all/a/golar-lng/golar-entered-into-20-year-agreements-for-5-95mtpa-nameplate-capacity-in-argentina-one-of-the-worlds-largest-flng-development-projects-56afc9e7",
-      "verified": "2026-10-13"
+      "verified": "2026-12-10"
     },
     {
       "name": "FLNG Gimi",
@@ -927,7 +929,7 @@
       "contract_end": "2045-06",
       "status": "On Production",
       "year_delivered": 2025,
-      "notes": "모리타니·세네갈 Greater Tortue Ahmeyim(GTA) · 고객 bp, 20년 계약\n공칭 2.7 MTPA · 상업 운전 2025-06\n[2026-10-13 감사] 고객 Eni→bp(GTA, 20년 계약), 공칭 2.7 MTPA, 상업운전 2025-06. 수심 2,700m·가스 330은 출처 없어 null(GTA FLNG는 연안 허브에 계류).",
+      "notes": "모리타니·세네갈 Greater Tortue Ahmeyim(GTA) · 고객 bp, 20년 계약\n공칭 2.7 MTPA · 상업 운전 2025-06\n[2026-10-13 감사] 고객 Eni→bp(GTA, 20년 계약), 공칭 2.7 MTPA, 상업운전 2025-06. 수심 2,700m·가스 330은 출처 없어 null(GTA FLNG는 연안 허브에 계류).\n[2026-12-10 갱신] Golar 3분기(2026-11-19): 누적 50 화물 선적, 과생산 지속(계약 일당 대비 프리미엄 2분기 17%→3분기 12%).",
       "detail": {
         "hull_type": "LNG 운반선 전환 (Moss-type, Keppel FELS Singapore)",
         "yard": "Hull: Keppel Shipyard, Singapore (conversion of 1976 Moss LNG carrier Gimi) · Topsides/integration: Keppel Shipyard, Singapore",
@@ -951,9 +953,9 @@
         "yard_source_url": "https://www.keppel.com/media/keppel-receives-final-approval-for-the-conversion-of-gimi-flng-project-6580",
         "yard_confidence": "high"
       },
-      "notes_en": "Greater Tortue Ahmeyim (GTA), Mauritania/Senegal · client bp, 20-year contract\nNameplate 2.7 MTPA · commercial operations Jun 2025\n[2026-10-13 audit] Client Eni→bp (GTA, 20-year contract), nameplate 2.7 MTPA, commercial operations Jun 2025. 2,700m WD and gas 330 unsourced → null (the GTA FLNG is moored at a nearshore hub).",
+      "notes_en": "Greater Tortue Ahmeyim (GTA), Mauritania/Senegal · client bp, 20-year contract\nNameplate 2.7 MTPA · commercial operations Jun 2025\n[2026-10-13 audit] Client Eni→bp (GTA, 20-year contract), nameplate 2.7 MTPA, commercial operations Jun 2025. 2,700m WD and gas 330 unsourced → null (the GTA FLNG is moored at a nearshore hub).\n[2026-12-10 update] Golar Q3 (2026-11-19): 50 cargoes offloaded, overproduction continues (premium over contractual rate 17% in Q2 → 12% in Q3).",
       "source_url": "https://www.hellenicshippingnews.com/?p=1124255",
-      "verified": "2026-10-13"
+      "verified": "2026-12-10"
     },
     {
       "name": "Coral Sul FLNG",
@@ -2729,12 +2731,12 @@
       "water_depth_m": 1690,
       "oil_capacity_kboed": 250,
       "storage_mmbbl": 2.0,
-      "contract_start": null,
+      "contract_start": "2026-11",
       "contract_end": null,
-      "status": "Hook-up & Commissioning",
+      "status": "On Production",
       "year_delivered": 2026,
-      "notes": "MODEC 건조 · Uaru(Stabroek 5번째) 개발용 · 원유 250k b/d, 가스 540 MMcfd, 수심 1,690m\n2026-08 가이아나 도착 후 해상 연결·시운전 — ExxonMobil(2026-11-12): 4분기 가동 예정, 첫 생산 미발표\n소유 구조는 출처에 명시 없음\n[2026-10-14 감사] 신규 등록: OGJ(2026-08-24) 250k b/d·가스 540 MMcfd·저장 ~200만 bbl·수심 1,690m·spread mooring, MODEC 인도 확인. [2026-11-14] 상태 유지(Hook-up & Commissioning): ExxonMobil 2026-11-12 보도자료 — Stabroek 4개 프로젝트에서 ~90만 b/d 생산 중, 5번째 Uaru는 4분기 가동 예정(아직 first oil 미발표).",
-      "notes_en": "Built by MODEC for Uaru (Stabroek's 5th development) · 250k b/d oil, 540 MMcfd gas, 1,690m WD\nArrived off Guyana Aug 2026; hook-up and commissioning — ExxonMobil (2026-11-12): startup planned Q4, first oil not yet announced\nOwnership not stated in sources\n[2026-10-14 audit] Added: OGJ (2026-08-24) confirms 250k b/d, 540 MMcfd gas, ~2 MMbbl storage, 1,690m WD, spread mooring, delivered by MODEC. [2026-11-14] Status unchanged (Hook-up & Commissioning): ExxonMobil release of 2026-11-12 — ~900,000 b/d from four Stabroek projects; fifth project Uaru expected to start up in Q4 (first oil not yet announced).",
+      "notes": "MODEC 건조 · Uaru(Stabroek 5번째) 개발용 · 원유 250k b/d, 가스 540 MMcfd, 수심 1,690m\n2026-11-16 first oil · 2026-11-24 기준 약 80k bpd, 2027년 1분기 250k bpd 도달 예상 · MODEC 운영\n소유 구조는 출처에 명시 없음\n[2026-12-10 갱신] 상태 Hook-up & Commissioning→On Production: ExxonMobil first oil 2026-11-16(World Oil·OGJ). [2026-10-14 감사] 신규 등록: OGJ(2026-08-24) 250k b/d·가스 540 MMcfd·저장 ~200만 bbl·수심 1,690m·spread mooring, MODEC 인도 확인.",
+      "notes_en": "Built by MODEC for Uaru (Stabroek's 5th development) · 250k b/d oil, 540 MMcfd gas, 1,690m WD\nFirst oil 2026-11-16 · ~80k bpd as of Nov 24, 250k bpd expected in Q1 2027 · operated by MODEC\nOwnership not stated in sources\n[2026-12-10 update] Status Hook-up & Commissioning→On Production: ExxonMobil first oil 2026-11-16 (World Oil, OGJ). [2026-10-14 audit] Added: OGJ (2026-08-24) confirms 250k b/d, 540 MMcfd gas, ~2 MMbbl storage, 1,690m WD, spread mooring, delivered by MODEC.",
       "detail": {
         "hull_type": null,
         "yard": null,
@@ -2755,8 +2757,8 @@
         "rig_demand": null,
         "notable": null
       },
-      "source_url": "https://www.ogj.com/exploration-development/news/55400232/exxon-mobil-guyana-receives-errea-wittu-fpso-at-uaru-field",
-      "verified": "2026-11-14"
+      "source_url": "https://www.worldoil.com/news/2026/11/16/exxonmobil-starts-uaru-production-lifting-guyana-capacity-to-1-1-mmbpd/",
+      "verified": "2026-12-10"
     }
   ],
   "orderbook": [
@@ -3215,7 +3217,7 @@
       "delivery": "2027-Q4",
       "status": "Under Construction",
       "confidence": "low",
-      "notes": "Golar MkII 3호기(Esperanza) · 액화 3.5 MTPA · Fuji LNG 개조, CIMC Raffles(옌타이)\n총 개조 예산 약 $2.2B(자기자본) · 2027년 말 인도 → 2028년 가동\n고객 Southern Energy(아르헨티나) 20년 용선\n[2026-11-15 감사] Golar 1분기(2026): 일정·예산 내, 완공 2027년 4분기, 집행 약 $1.2B / 예산 $2.2B. [정정 2026-10-08] Golar MkII 3.5 MTPA FLNG, CIMC Raffles(옌타이)에서 LNG선 개조 — 총 개조 예산 ~$2.2B(자기자본 조달). Southern Energy(아르헨티나) 20년 용선(순 EBITDA backlog $8B), 2027년 말 인도 → 2028년 가동. 기존 \"삼성중공업 $3.5B·운영사 미정·2029-Q2\"는 오류. 출처: Golar Q1 2026 results, World Oil(2025-08). [2026-10-13 감사] CIMC Raffles 개조·총 예산 ~$2.2B·2027년 말 인도·SESA 20년 용선 확인(Golar 실적; Fuji LNG 개조 EPC $1.6B — LNG Prime). Golar의 MkII 3호기(Esperanza)로, 2029년 말 인도 예정인 4호기와는 별개. 공정률 5%·가스 470은 출처 없어 null.",
+      "notes": "Golar MkII 3호기(Esperanza) · 액화 3.5 MTPA · Fuji LNG 개조, CIMC Raffles(옌타이)\n총 개조 예산 약 $2.2B(자기자본) · 2027년 말 인도 → 2028년 가동\n고객 Southern Energy(아르헨티나) 20년 용선\n[2026-11-15 감사] Golar 1분기(2026): 일정·예산 내, 완공 2027년 4분기, 집행 약 $1.2B / 예산 $2.2B. [정정 2026-10-08] Golar MkII 3.5 MTPA FLNG, CIMC Raffles(옌타이)에서 LNG선 개조 — 총 개조 예산 ~$2.2B(자기자본 조달). Southern Energy(아르헨티나) 20년 용선(순 EBITDA backlog $8B), 2027년 말 인도 → 2028년 가동. 기존 \"삼성중공업 $3.5B·운영사 미정·2029-Q2\"는 오류. 출처: Golar Q1 2026 results, World Oil(2025-08). [2026-10-13 감사] CIMC Raffles 개조·총 예산 ~$2.2B·2027년 말 인도·SESA 20년 용선 확인(Golar 실적; Fuji LNG 개조 EPC $1.6B — LNG Prime). Golar의 MkII 3호기(Esperanza)로, 2029년 말 인도 예정인 4호기와는 별개. 공정률 5%·가스 470은 출처 없어 null.\n[2026-12-10 갱신] Golar 3분기: 일정·예산 내, 누적 투자 $1.6B(자기자본), 선체 결합·상부 모듈 탑재 후 통합 진행, 완공 2027년 4분기, 계약 개시 2028년 하반기.",
       "detail": {
         "hull_type": "LNG 운반선 전환 (Fuji LNG, 2004년 건조)",
         "water_depth_m": null,
@@ -3249,9 +3251,9 @@
         "notable_en": "Conversion of the Fuji LNG vessel; hull cut and liquefaction midbody inserted at CIMC Raffles Yantai. $1.6B EPC."
       },
       "yard_en": "CIMC Raffles Yantai (CN) — Fuji LNG conversion",
-      "notes_en": "Golar MkII #3 (Esperanza) · 3.5 MTPA · Fuji LNG conversion at CIMC Raffles (Yantai)\nTotal conversion budget ~$2.2B (equity funded) · delivery end-2027 → operations 2028\nClient Southern Energy (Argentina), 20-year charter\n[2026-11-15 audit] Golar Q1 2026: on time and budget, completion Q4 2027, ~$1.2B spent of $2.2B budget. [Corrected 2026-10-08] Golar MkII 3.5 MTPA FLNG, LNG carrier conversion at CIMC Raffles (Yantai) — total conversion budget ~$2.2B (equity funded). 20-year charter to Southern Energy (Argentina) (net EBITDA backlog $8B); delivery end-2027 → operations 2028. The earlier \"Samsung Heavy Industries $3.5B / operator TBD / 2029-Q2\" was wrong. Sources: Golar Q1 2026 results, World Oil (Aug 2025). [2026-10-13 audit] Confirmed CIMC Raffles conversion, ~$2.2B total budget, delivery end-2027, 20-year SESA charter (Golar results; Fuji LNG conversion EPC $1.6B — LNG Prime). This is Golar's third FLNG (MkII, Esperanza), separate from the fourth unit due end-2029. Progress 5% and gas 470 unsourced → null.",
+      "notes_en": "Golar MkII #3 (Esperanza) · 3.5 MTPA · Fuji LNG conversion at CIMC Raffles (Yantai)\nTotal conversion budget ~$2.2B (equity funded) · delivery end-2027 → operations 2028\nClient Southern Energy (Argentina), 20-year charter\n[2026-11-15 audit] Golar Q1 2026: on time and budget, completion Q4 2027, ~$1.2B spent of $2.2B budget. [Corrected 2026-10-08] Golar MkII 3.5 MTPA FLNG, LNG carrier conversion at CIMC Raffles (Yantai) — total conversion budget ~$2.2B (equity funded). 20-year charter to Southern Energy (Argentina) (net EBITDA backlog $8B); delivery end-2027 → operations 2028. The earlier \"Samsung Heavy Industries $3.5B / operator TBD / 2029-Q2\" was wrong. Sources: Golar Q1 2026 results, World Oil (Aug 2025). [2026-10-13 audit] Confirmed CIMC Raffles conversion, ~$2.2B total budget, delivery end-2027, 20-year SESA charter (Golar results; Fuji LNG conversion EPC $1.6B — LNG Prime). This is Golar's third FLNG (MkII, Esperanza), separate from the fourth unit due end-2029. Progress 5% and gas 470 unsourced → null.\n[2026-12-10 update] Golar Q3: on time and budget, $1.6B invested to date (equity), hull sections joined and topside modules lifted with integration under way, completion Q4 2027, contract start H2 2028.",
       "source_url": "https://lngprime.com/asia/golar-inks-1-6-billion-epc-deal-for-flng-conversion/125892/",
-      "verified": "2026-11-15"
+      "verified": "2026-12-10"
     },
     {
       "name": "FLNG MkII #2 (Golar 4th FLNG)",
@@ -3265,8 +3267,8 @@
       "oil_capacity_kboed": null,
       "delivery": "2029-Q4",
       "status": "Under Construction",
-      "notes": "Golar 4번째 FLNG(두 번째 MkII) · 액화 3.5 MTPA\n2026-08-13 CIMC Raffles와 EPC 계약 · 현장 인도 기준 총 예산 약 $2.45B · 조선소 인도 2029년 말\n개조용 LNG선 확보(Golar 발표에는 선명 없음, Baird Maritime은 Grace Dahlia로 보도) · 장기 용선처 협상 중",
-      "notes_en": "Golar's 4th FLNG (second MkII) · 3.5 MTPA\nEPC with CIMC Raffles signed Aug 13, 2026 · total budget ~$2.45B delivered to site · yard delivery end-2029\nDonor LNG carrier secured (not named by Golar; Baird Maritime reports Grace Dahlia) · long-term charter under discussion",
+      "notes": "Golar 4번째 FLNG(두 번째 MkII) · 액화 3.5 MTPA\n2026-08-13 CIMC Raffles와 EPC 계약 · 현장 인도 기준 총 예산 약 $2.45B(개조용 선박 포함) · 조선소 인도 2029년 말\n개조용 LNG선 Grace Dahlia(2013년 건조, 177,427 cbm) 인수·CIMC Raffles 입고(Golar 3분기 발표) · 장기 용선처 협상 중\n[2026-12-10 갱신] Golar 3분기: FID 2026-08-12, 용선처 미확정 — 장기 용선 협의 중이며 4호기 계약 전에는 5호기 발주 안 함.",
+      "notes_en": "Golar's 4th FLNG (second MkII) · 3.5 MTPA\nEPC with CIMC Raffles signed Aug 13, 2026 · total budget ~$2.45B including donor vessel delivered to site · yard delivery end-2029\nDonor LNG carrier Grace Dahlia (built 2013, 177,427 cbm) acquired and arrived at CIMC Raffles (Golar Q3 release) · long-term charter under discussion\n[2026-12-10 update] Golar Q3: FID 2026-08-12, still uncommitted — in detailed charter talks; no fifth FLNG until FLNG four is contracted.",
       "detail": {
         "hull_type": "LNG 운반선 개조 (MkII)",
         "hull_type_en": "LNG carrier conversion (MkII)",
@@ -3275,7 +3277,7 @@
         "construction_progress_pct": null
       },
       "source_url": "https://mfn.se/all/a/golar-lng/golar-lng-orders-4th-flng-unit-for-2029-delivery-ea21e43e",
-      "verified": "2026-10-13"
+      "verified": "2026-12-10"
     },
     {
       "name": "FPSO P-87 (SEAP II)",
