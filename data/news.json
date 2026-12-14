@@ -1,8 +1,71 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "update_frequency": "Weekly review + ad hoc for major contracts, earnings and project milestones",
   "update_frequency_ko": "주 1회 정기 점검 + 주요 계약/실적/프로젝트 이벤트 발생 시 수시 업데이트",
   "items": [
+    {
+      "id": 177,
+      "date": "2026-12-14",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "BP Agrees North Sea Sale to Serica for Up to $3.6B",
+      "summary": "BP가 클레어·스키힐리온·ETAP 허브 등 북해 13개 필드 지분을 Serica Energy에 최대 36억 달러(선급 약 24.5억 달러, 마일스톤 연동 최대 11.5억 달러)에 매각하기로 했다. 2026년 순생산량은 약 8만 boe/d, 확인·추정 매장량은 약 2.96억 boe이며 완료는 2027년 말, Serica 주주 승인이 필요하다. 별도로 SOCAR와 미국 Haynesville 가스 개발 파트너십도 발표했다.",
+      "summary_en": "BP agreed to sell stakes in 13 North Sea fields, including the Clair, Schiehallion and ETAP hubs, to Serica Energy for up to $3.6B (about $2.45B upfront plus up to $1.15B tied to production and milestones). The assets produce about 80,000 boe/d net in 2026 with about 296 million boe of proven and probable reserves; completion is expected by end-2027 and needs Serica shareholder approval. BP also announced a US Haynesville gas partnership with SOCAR.",
+      "companies": [
+        "BP",
+        "Serica Energy",
+        "SOCAR"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/bp_agrees_north_sea_sale_to_serica_us_gas_partnership_with_socar-14-dec-2026-185302-article/"
+    },
+    {
+      "id": 176,
+      "date": "2026-12-10",
+      "sector": "E&P/CAPEX",
+      "category": "Outlook",
+      "title": "Shell Approves Development of Four Malaysian Gas Fields",
+      "summary": "Shell과 파트너가 사라왁 빈툴루 앞바다 가스전 4곳(Teja·Pepulut, Temu·Inai)에 대해 FID를 내렸다. 최대 약 3.2억 입방피트/일 규모이며 기존 인프라를 재활용하는 최소설비 탭백 방식으로 2029년 가동을 목표로 하고, 가스는 말레이시아 LNG 플랜트로 공급된다. 투자비는 기사에 공개되지 않았다.",
+      "summary_en": "Shell and partners took FID on four gas fields off Bintulu, Sarawak (Teja and Pepulut, Temu and Inai). Capacity is up to about 320 MMcf/d via a minimum-facilities tie-back reusing existing infrastructure, with start-up in 2029 and gas feeding the Malaysia LNG plant. Capex was not disclosed.",
+      "companies": [
+        "Shell",
+        "Petronas",
+        "TotalEnergies"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/shell_approves_development_of_malaysian_gas_fields-10-dec-2026-185281-article/"
+    },
+    {
+      "id": 175,
+      "date": "2026-12-09",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "Exxon Takes Over Roraima Block Off Guyana",
+      "summary": "엑손모빌이 옥시덴탈과의 합작으로 가이아나 Roraima 광구(약 19,440㎢, 스타브룩 인접)의 운영권을 인수하며 지분 80%를 보유한다. 기존 운영사는 아나다코였고 가이아나-베네수엘라 영유권 분쟁으로 2013년부터 불가항력 상태다. 가이아나는 2027년 초 ICJ 판결이 유리하게 나오면 탐사를 확대할 계획이다.",
+      "summary_en": "ExxonMobil will operate the Roraima block off Guyana (about 19,440 sq km, bordering Stabroek) with an 80% stake via a joint venture with Occidental. Former operator Anadarko's exploration has been under force majeure since 2013 due to the Guyana-Venezuela dispute; Guyana plans to ramp up exploration if the ICJ rules in its favor, expected in early 2027.",
+      "companies": [
+        "ExxonMobil",
+        "Occidental"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/exxon_takes_over_roraima_block_off_guyana-09-dec-2026-185271-article/"
+    },
+    {
+      "id": 174,
+      "date": "2026-12-07",
+      "sector": "E&P/CAPEX",
+      "category": "M&A",
+      "title": "Petronas to Acquire 30% in Bay du Nord Oil Project",
+      "summary": "Petronas가 Equinor로부터 캐나다 Bay du Nord 프로젝트 지분 30%를 인수한다. 완료 후 Equinor 40%(운영사), Petronas·Shell 각 30%이며 1단계는 FPSO로 Bay du Nord·Cambriol을 연결해 약 4억 배럴을 개발한다. FID는 2027년 초, 생산은 2031년 예상이며 총 투자 약 140억 캐나다 달러다.",
+      "summary_en": "Petronas will acquire a 30% stake in Canada's Bay du Nord project from Equinor. After the deal Equinor keeps 40% as operator, with Petronas and Shell at 30% each. Phase 1 ties back Bay du Nord and Cambriol to an FPSO for about 400 million barrels recoverable; FID is expected in early 2027, first production in 2031, with projected investment of about CAD 14B.",
+      "companies": [
+        "Petronas",
+        "Equinor",
+        "Shell"
+      ],
+      "source": "Rigzone",
+      "url": "https://www.rigzone.com/news/petronas_to_acquire_30_percent_in_bay_du_nord_oil_project-07-dec-2026-185251-article/"
+    },
     {
       "id": 169,
       "date": "2026-12-04",
@@ -1830,100 +1893,6 @@
       "source": "Offshore Energy",
       "url": "https://www.offshore-energy.biz/bp-entrusts-subsea-decom-and-recycling-job-at-uk-field-to-deepocean/",
       "summary_en": "BP awarded DeepOcean the removal of subsea infrastructure at the Foinaven field west of Shetland, recovering ten flexible risers, three dynamic umbilicals and one static umbilical from the former Foinaven FPSO location for recycling, reflecting growing decommissioning demand for ageing offshore infrastructure."
-    },
-    {
-      "id": 56,
-      "date": "2026-06-16",
-      "sector": "Drilling",
-      "category": "Contract",
-      "title": "Transocean Secures $185M in Contracts for Semi-Subs in Norway and Australia",
-      "summary": "Transocean이 가혹 환경 반잠수식 리그 2척에 총 $185M 규모 계약을 확보했다. Transocean Norge는 Harbour Energy와 노르웨이 5공 계약(~300일, $149M, 2028 Q1 착수), Transocean Equinox는 Santos와 호주 2공 계약(~90일, $36M, 2027 Q2 착수). 양 계약 모두 옵션 포함으로 추가 백로그 확대 여지가 있다.",
-      "companies": [
-        "Transocean",
-        "Harbour Energy",
-        "Santos"
-      ],
-      "source": "GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/06/16/3313086/0/en/Transocean-Ltd-Announces-Contract-Awards-Totaling-185-Million.html",
-      "summary_en": "Transocean secured $185 million of contracts for two harsh-environment semi-submersibles: Transocean Norge won a five-well Harbour Energy contract in Norway (~300 days, ~$149 million, from Q1 2028) and Transocean Equinox a two-well Santos contract in Australia (~90 days, ~$36 million, from Q2 2027), both with options."
-    },
-    {
-      "id": 55,
-      "date": "2026-06-15",
-      "sector": "FPSO/FLNG",
-      "category": "Fleet",
-      "title": "BW Opal FPSO Achieves Interim Performance Test at Barossa LNG",
-      "summary": "BW Offshore의 BW Opal FPSO가 호주 북부 Santos 운영 Barossa LNG 프로젝트에서 Interim Performance Test(IPT)를 완료했다. IPT 달성으로 지급 day rate가 85% 수준으로 상향됐으며, 다음 이정표인 Practical Completion 도달 시 15년 장기 charter 계약이 본격 개시된다. 2025년 9월 first gas 이후 2026년 5월 생산 재개, 정상 램프업 중.",
-      "companies": [
-        "BW Offshore",
-        "Santos"
-      ],
-      "source": "GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/06/15/3311503/0/en/BW-Offshore-BW-Opal-achieves-Interim-Performance-Test-milestone.html",
-      "summary_en": "BW Offshore's BW Opal FPSO completed its Interim Performance Test at Santos' Barossa LNG project off northern Australia, raising the payable dayrate to 85%. Practical Completion will trigger the full rate and the 15-year firm charter; the unit achieved first gas in September 2025 and restarted production in May 2026."
-    },
-    {
-      "id": 52,
-      "date": "2026-06-13",
-      "sector": "E&P/CAPEX",
-      "category": "M&A",
-      "title": "ExxonMobil explores major acquisition targets including Woodside",
-      "summary": "Bloomberg에 따르면 ExxonMobil이 LNG와 아시아 입지 강화를 위해 호주 Woodside를 포함한 여러 인수 대상을 내부적으로 초기 검토하고 있습니다. 보도 후 Woodside ADR이 최대 14% 올랐습니다.",
-      "companies": [
-        "ExxonMobil",
-        "Woodside Energy"
-      ],
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/exxonmobil_explores_acquisitions_including_woodside-13-jun-2026-183916-article/?rss=true",
-      "summary_en": "ExxonMobil is studying potential acquisition targets including Australia's Woodside to deepen its LNG and Asian presence, Bloomberg reported, citing early-stage internal discussions. Woodside's ADRs rose as much as 14%.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 53,
-      "date": "2026-06-12",
-      "sector": "E&P/CAPEX",
-      "category": "M&A",
-      "title": "Aker BP increases stake in Johan Sverdrup following redetermination",
-      "summary": "Johan Sverdrup 유닛 재산정 결과 Aker BP 지분이 31.5733%에서 31.7163%로 늘어 향후 2년간 220만 boe를 추가로 받습니다. Aker BP는 과거 투자 재배분분으로 세전 약 3억 크로네를 지급합니다.",
-      "companies": [
-        "Aker BP"
-      ],
-      "source": "Rigzone",
-      "url": "https://www.rigzone.com/news/aker_bp_raises_stake_in_norways_johan_sverdrup-12-jun-2026-183913-article/?rss=true",
-      "summary_en": "A redetermination of the Johan Sverdrup unit raised Aker BP's stake from 31.5733% to 31.7163%, entitling it to 2.2 million boe over two years; Aker BP will pay about NOK 300 million before tax for reallocated historic investments.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 50,
-      "date": "2026-06-12",
-      "sector": "Drilling",
-      "category": "Contract",
-      "title": "Havtil clears Equinor's North Sea P&A with COSL Promoter",
-      "summary": "노르웨이 해양산업청(Havtil)이 Equinor의 북해 Tordis 유전 영구 폐공(P&A) 작업에 COSL Drilling Europe의 2012년 건조 반잠수식 COSL Promoter 사용을 승인했습니다. 대상은 34/7-K-4 HT2 유정입니다.",
-      "companies": [
-        "Equinor",
-        "COSL Drilling Europe"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/equinors-north-sea-pa-ops-with-cosls-2012-built-rig-cleared-for-action/",
-      "summary_en": "Norway's Havtil gave Equinor consent to use COSL Drilling Europe's 2012-built semi-submersible COSL Promoter for permanent plug and abandonment of well 34/7-K-4 HT2 on the Tordis field in the North Sea.",
-      "fact_checked": "2026-10-08"
-    },
-    {
-      "id": 51,
-      "date": "2026-06-11",
-      "sector": "FPSO/FLNG",
-      "category": "Earnings",
-      "title": "Petrobras completes first offloading from Hanwha Ocean-built FPSO P-79",
-      "summary": "Búzios 8번째 FPSO인 P-79가 5월 1일 첫 생산에 이어 5월 30일 첫 원유 하역을 마쳐 Petrobras의 매출이 발생하기 시작했습니다. 한화오션이 선체와 상부 설비 EPC를 맡았으며, 2025년 11월 거제를 출항해 2026년 2월 현장에 도착했습니다.",
-      "companies": [
-        "Petrobras",
-        "Hanwha Ocean"
-      ],
-      "source": "Offshore Energy",
-      "url": "https://www.offshore-energy.biz/hanwha-ocean-built-fpsos-oil-offloading-opens-revenue-flows-for-petrobras/",
-      "summary_en": "P-79, the eighth FPSO at Búzios, completed its first oil offloading on 30 May after first oil on 1 May, starting revenue for Petrobras. Hanwha Ocean performed the EPC for hull and topsides; the unit left Geoje in November 2025 and reached the field in February 2026.",
-      "fact_checked": "2026-10-08"
     }
   ],
   "fact_check_note": "2026-10-08: 자동 작성(Haiku) 기사 86건을 원문과 대조해 요약 재작성(국/영), 오류 제목 정정, 2024년 기사 오등재 1건(id 34) 삭제."
