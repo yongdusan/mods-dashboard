@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "data_quality": {
     "contract_data": {
       "confidence": "medium",
@@ -73,8 +73,8 @@
   },
   "prev_week": {
     "total": 161,
-    "on_contract": 118,
-    "idle_stacked": 43
+    "on_contract": 120,
+    "idle_stacked": 41
   },
   "rigs": [
     {
@@ -2967,12 +2967,12 @@
       "contractor": "Noble",
       "type": "Drillship",
       "water_depth_ft": 12000,
-      "status": "On Contract",
-      "operator": "Planet One",
+      "status": "Idle",
+      "operator": null,
       "location": "Ghana",
-      "contract_start": "2026-10",
-      "contract_end": "2026-11",
-      "day_rate_kusd": 430,
+      "contract_start": null,
+      "contract_end": null,
+      "day_rate_kusd": null,
       "specs": {
         "build_year": 2014,
         "build_yard": "Samsung Heavy Industries",
@@ -2984,12 +2984,12 @@
         "variable_deck_load_t": 4500,
         "generation": "7th Gen"
       },
-      "source": "Noble Fleet Status Report, Oct 26 2026",
-      "source_url": "https://noblecorp.com/our-investors/reports-filings/fleet-status-report/",
+      "source": "Offshore Magazine (2026-12-09), Noble FSR 2026-10-26",
+      "source_url": "https://www.offshore-mag.com/drilling-completion/news/55424241/noble-noble-secures-us-gulf-drillship-contracts-completes-ghana-deepwater-well",
       "confidence": "high",
-      "data_note": "Tullow 가나 2025-11~2026-09 종료\n현재: Planet One 가나 2026-10~11 $430k + 가격 미정 옵션 2공(FSR 2026-10-26)\n다음: Shell 미국 멕시코만 2027년 4분기~2031년 3분기(4년, 기본 $606M)\n[2026-11-14 감사] Idle(Planet One 2026-12~2027-02 예정)→On Contract, Planet One 2026-10~2026-11 $430k: FSR(2026-10-26) \"Ghana | Planet One | Oct-26 | Nov-26 | $430,000 | Plus two unpriced option wells\". 이후 Shell US Gulf Q4-27–Q3-31. 이전 FSR의 Amni Feb-27–Mar-27 $450k 행은 10월 FSR에 없음.",
-      "data_note_en": "Tullow Ghana Nov 2025–Sep 2026 ended\nCurrent: Planet One Ghana Oct–Nov 2026 $430k plus two unpriced option wells (FSR 2026-10-26)\nNext: Shell US Gulf Q4 2027–Q3 2031 (4 years, base $606M)\n[2026-11-14 audit] Idle (Planet One 2026-12–2027-02 planned) → On Contract, Planet One 2026-10–2026-11 $430k: FSR (2026-10-26) \"Ghana | Planet One | Oct-26 | Nov-26 | $430,000 | Plus two unpriced option wells\". Then Shell US Gulf Q4-27–Q3-31. The Amni Feb-27–Mar-27 $450k row from the prior FSR is not in the October FSR.",
-      "verified": "2026-11-14"
+      "data_note": "Planet One 가나 시추 완료(2026-12-09 보도) — 현재 계약 없음(계약 개시 전)\n다음: Shell 미국 멕시코만 2027년 4분기~2031년 3분기(4년, 기본 $606M)\n다음: Shell 미국 멕시코만 2027년 4분기~2031년 3분기(4년, 기본 $606M)\n[2026-11-14 감사] Idle(Planet One 2026-12~2027-02 예정)→On Contract, Planet One 2026-10~2026-11 $430k: FSR(2026-10-26) \"Ghana | Planet One | Oct-26 | Nov-26 | $430,000 | Plus two unpriced option wells\". 이후 Shell US Gulf Q4-27–Q3-31. 이전 FSR의 Amni Feb-27–Mar-27 $450k 행은 10월 FSR에 없음.\n[2026-12-15 감사] On Contract→Idle; 운영사 Planet One→null; 계약 2026-10~2026-11 $430k→null: Planet One 가나 첫 심해 탐사정 완료(Offshore Magazine 2026-12-09), 후속 계약 미확인.",
+      "data_note_en": "Planet One Ghana well completed (reported 2026-12-09) — no current contract (before next start)\nNext: Shell US Gulf Q4 2027–Q3 2031 (4 years, base $606M)\nNext: Shell US Gulf Q4 2027–Q3 2031 (4 years, base $606M)\n[2026-11-14 audit] Idle (Planet One 2026-12–2027-02 planned) → On Contract, Planet One 2026-10–2026-11 $430k: FSR (2026-10-26) \"Ghana | Planet One | Oct-26 | Nov-26 | $430,000 | Plus two unpriced option wells\". Then Shell US Gulf Q4-27–Q3-31. The Amni Feb-27–Mar-27 $450k row from the prior FSR is not in the October FSR.\n[2026-12-15 audit] On Contract→Idle; operator Planet One→null; contract Oct–Nov 2026 $430k→null: Planet One's first Ghana deepwater exploration well completed (Offshore Magazine 2026-12-09); no follow-on contract confirmed.",
+      "verified": "2026-12-15"
     },
     {
       "name": "Noble Viking",
@@ -3170,11 +3170,11 @@
       "contractor": "Noble",
       "type": "Drillship",
       "water_depth_ft": 12000,
-      "status": "On Contract",
-      "operator": "Occidental",
+      "status": "Idle",
+      "operator": null,
       "location": "US Gulf of Mexico",
-      "contract_start": "2024-11",
-      "contract_end": "2026-11",
+      "contract_start": "2027-01",
+      "contract_end": null,
       "day_rate_kusd": null,
       "specs": {
         "build_year": 2014,
@@ -3187,12 +3187,12 @@
         "variable_deck_load_t": null,
         "generation": null
       },
-      "source": "Noble Fleet Status Report, Oct 26 2026",
-      "source_url": "https://noblecorp.com/our-investors/reports-filings/fleet-status-report/",
+      "source": "Offshore Magazine (2026-12-09), Noble FSR 2026-10-26",
+      "source_url": "https://www.offshore-mag.com/drilling-completion/news/55424241/noble-noble-secures-us-gulf-drillship-contracts-completes-ghana-deepwater-well",
       "confidence": "high",
-      "data_note": "Occidental 2년 $350M(MPD 별도), 1년 옵션 3개(FSR)",
-      "data_note_en": "Occidental 2 years $350M (MPD separate), three 1-year options (FSR)",
-      "verified": "2026-11-14"
+      "data_note": "Occidental 2024-11~2026-11 종료 — 현재 계약 없음(계약 개시 전)\n다음: 미공개 운영사 미국 멕시코만 1공 약 80일, 2027-01 초~중순 개시(일률 미공시)\n다음: Walter Oil & Gas 1공 약 110일, 2027년 2분기 초 개시, $500k(추가 서비스 포함)\n[2026-12-15 감사] On Contract(Occidental 2024-11~2026-11)→Idle, 다음 계약 2027-01(운영사 미공개): Noble 발표(Offshore Magazine 2026-12-09). Occidental 옵션 행사는 확인되지 않음.",
+      "data_note_en": "Occidental Nov 2024–Nov 2026 ended — no current contract (before next start)\nNext: undisclosed operator, US Gulf, one well ~80 days, starting early-to-mid Jan 2027 (dayrate not disclosed)\nNext: Walter Oil & Gas, one well ~110 days, starting early Q2 2027, $500k (incl. additional services)\n[2026-12-15 audit] On Contract (Occidental Nov 2024–Nov 2026)→Idle, next contract Jan 2027 (undisclosed operator): Noble announcement (Offshore Magazine 2026-12-09). No Occidental option exercise confirmed.",
+      "verified": "2026-12-15"
     },
     {
       "name": "Noble BlackHornet",
