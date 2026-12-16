@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-12-16",
   "companies": [
     {
       "name": "Transocean",
       "ticker": "RIG",
-      "note": "Acquiring Valaris for $5.8B (announced Feb 2026); all regulatory approvals received; closing expected on or about Dec 1, 2026 (Q3 releases, Nov 2, 2026). Q3 2026 reported Nov 2.",
+      "note": "Closed the $5.8B Valaris acquisition on Dec 1, 2026 (announced Feb 2026); combined fleet 68 units, ~$16.5B EV, ~$12.7B backlog per company release. Q3 2026 reported Nov 2 (stand-alone Transocean).",
       "company_profile": {
         "founded": 1953,
         "hq": "Steinhausen, Switzerland",
@@ -244,7 +244,7 @@
     {
       "name": "Valaris",
       "ticker": "VAL",
-      "note": "Merger with Transocean pending ($5.8B, announced Feb 2026); all regulatory approvals received; closing expected on or about Dec 1, 2026 (Q3 release, Nov 2, 2026). Earnings calls discontinued.",
+      "note": "Acquired by Transocean ($5.8B) — closed Dec 1, 2026; Valaris shares delisted from NYSE. Q3 2026 (Nov 2) is the last stand-alone report. Earnings calls discontinued.",
       "company_profile": {
         "founded": 1975,
         "hq": "Hamilton, Bermuda / Houston, USA",
